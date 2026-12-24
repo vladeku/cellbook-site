@@ -1,0 +1,56 @@
+:root {
+  color-scheme: light dark;
+  --text: #1d1d1f;
+  --muted: #6e6e73;
+  --link: #4d2fc4;
+  --rule: #d2d2d7;
+  --bg: #ffffff;
+  --group: #f4f2fa;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #f5f5f7;
+    --muted: #a1a1a6;
+    --link: #ab98ff;
+    --rule: #424245;
+    --bg: #000000;
+    --group: #1c1c1e;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+main { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
+header a { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 700; font-size: 19px; letter-spacing: -0.01em; }
+header img { border-radius: 7px; }
+h1 { font-size: 44px; font-weight: 800; line-height: 1.1; letter-spacing: -0.032em; margin: 40px 0 8px; }
+h2 { font-size: 22px; margin: 36px 0 8px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+a { color: var(--link); }
+.lead { font-size: 21px; color: var(--muted); }
+.updated { color: var(--muted); font-size: 15px; }
+/* Support: a table of questions, each opens its answer. */
+.questions { margin-top: 32px; background: var(--group); border-radius: 22px; overflow: hidden; interpolate-size: allow-keywords; }
+.questions details + details { background: linear-gradient(var(--rule), var(--rule)) 20px 0 / 100% 1px no-repeat; }
+.questions summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; padding: 15px 20px; cursor: pointer; list-style: none; -webkit-tap-highlight-color: transparent; }
+.questions summary::-webkit-details-marker { display: none; }
+.questions summary::after { content: ""; flex: none; width: 9px; height: 9px; margin: 0 4px 0 0; border: solid var(--muted); border-width: 2px 2px 0 0; border-radius: 1px; rotate: 45deg; }
+.questions details[open] > summary::after { rotate: 135deg; }
+.questions h2 { margin: 0; font-size: 18px; font-weight: 600; line-height: 1.35; letter-spacing: -0.01em; }
+.questions summary:focus-visible { outline: 3px solid var(--link); outline-offset: -5px; border-radius: 18px; }
+.answer { padding: 0 48px 6px 20px; }
+@media (hover: hover) { .questions summary:hover h2 { color: var(--link); } }
+@media (prefers-reduced-motion: no-preference) {
+  .questions summary::after { transition: rotate .25s; }
+  .questions details::details-content { height: 0; overflow: clip; transition: height .3s cubic-bezier(.22, 1, .36, 1), content-visibility .3s allow-discrete; }
+  .questions details[open]::details-content { height: auto; }
+  .questions details[open] .answer { animation: answer .3s; }
+}
+@keyframes answer { from { opacity: 0; } }

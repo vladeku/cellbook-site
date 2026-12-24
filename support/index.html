@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Cellbook</title>
+<link rel="icon" href="/media/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/media/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+<header><a href="/"><img src="/media/icon.svg" width="32" height="32" alt="">Cellbook</a></header>
+
+<h1>Support</h1>
+<p class="lead">In Cellbook, open Settings and tap Contact Support: the letter comes with your device, iOS version and a diagnostics log. Or write to <a href="mailto:support@cellbook.app">support@cellbook.app</a>. Tell us what you did, and attach the notebook if you can.</p>
+
+<div class="questions">
+<details>
+<summary><h2>Where are my notebooks?</h2></summary>
+<div class="answer">
+<p>In the Files app, in the Cellbook folder, unless you chose another one. You find that folder in iCloud Drive, or in On My iPhone if iCloud Drive is off.</p>
+<p>iOS deletes On My iPhone › Cellbook together with the app, so move your notebooks out before you delete it. The folder in iCloud Drive stays.</p>
+</div>
+</details>
+<details>
+<summary><h2>How does a notebook read a data file?</h2></summary>
+<div class="answer">
+<p>Put the file next to the notebook and read it by name, for example <code>pd.read_csv("data.csv")</code>. You can add it in the Files app or in the notebook: open Notebook Files from the ••• menu, or with the folder button on iPad, and tap +.</p>
+<p>For a notebook outside the Cellbook folder, iOS gives the app that one file. Tap Open the Notebook’s Folder in Notebook Files, and Python can read the files next to it.</p>
+</div>
+</details>
+<details>
+<summary><h2>How does Python load data from the web?</h2></summary>
+<div class="answer">
+<p>Turn on Network for Python in Settings, or tap Turn On and Run under the cell that needs the internet. You can then use <code>requests</code>, <code>urllib</code> and <code>pd.read_csv</code> with an https link.</p>
+<p>Code can also send data out, so run only notebooks you trust. <code>aiohttp</code> and other libraries that open their own connections don’t work.</p>
+</div>
+</details>
+<details>
+<summary><h2>Can I install packages with pip?</h2></summary>
+<div class="answer">
+<p>No. You can use the packages that come with the app, and <code>%pip install</code> loads one of those. To see them with their versions, open Settings › Packages in Cellbook.</p>
+</div>
+</details>
+<details>
+<summary><h2>How do I open a notebook from a link?</h2></summary>
+<div class="answer">
+<p>Tap the link button above your files and paste the address of an <code>.ipynb</code> file or of its page on GitHub, Gist, Colab, nbviewer, GitLab, Hugging Face, Google Drive or Dropbox. In Safari, you can share the page to Cellbook.</p>
+<p>If the notebook is private, download it in the browser and open the file.</p>
+</div>
+</details>
+<details>
+<summary><h2>I bought Pro, but a package is still locked</h2></summary>
+<div class="answer">
+<p>Run the cell again.</p>
+<p>On a new device, or after you reinstall Cellbook, open the app while you are online: it looks for your purchase at launch. If Pro stays locked, tap Get Pro and then Restore. Use the Apple Account you paid with.</p>
+</div>
+</details>
+<details>
+<summary><h2>How do I get a refund?</h2></summary>
+<div class="answer">
+<p>Apple handles refunds. Request one at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
+</div>
+</details>
+</div>
+</main>
+</body>
+</html>

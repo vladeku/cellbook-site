@@ -1,0 +1,219 @@
+/* The landing page. It reads like a notebook: a violet title on top, then
+   cells that run as they come into view. The colours of the title are those of
+   the App Store page, the colours of the cells those of the app. */
+:root {
+  --ink: #17102f;
+  --muted: #5d5774;
+  --violet: #4d2fc4;
+  --violet-deep: #2b1585;
+  --night: #12083f;
+  --rule: #e2dfec;
+  --amber: linear-gradient(180deg, #ffd676, #ff9a45);
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, "Cascadia Code", Consolas, "Roboto Mono", monospace;
+  --round: ui-rounded, "SF Pro Rounded", var(--sans);
+  --side: max(22px, env(safe-area-inset-left), calc((100vw - 1160px) / 2));
+  --quint: cubic-bezier(.22, 1, .36, 1);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { overflow-x: clip; background: #5632c8; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--ink); font: 19px/1.5 var(--sans); overflow-x: clip; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ol, ul, pre, figure { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+img, video, svg { display: block; }
+img { max-width: 100%; height: auto; }
+em { font-style: normal; }
+a { color: inherit; }
+button { font: inherit; color: inherit; border: 0; background: none; padding: 0; cursor: pointer; }
+:focus-visible { outline: 3px solid #ff9a45; outline-offset: 4px; border-radius: 8px; }
+h1, h2 { font-weight: 800; letter-spacing: -.032em; line-height: 1.08; text-wrap: balance; }
+h2 { font-size: clamp(34px, 4.6vw, 54px); }
+h2 em { color: var(--violet); }
+p { text-wrap: pretty; }
+
+/* Apple's badge: their artwork as it is, no motion, a quarter of its height
+   clear on each side. */
+.store { display: inline-block; margin: 15px; border-radius: 10px; }
+.store img { width: 180px; height: auto; }
+
+/* ---- Title ---- */
+.hero {
+  position: relative; overflow: hidden; color: #fff; text-align: center;
+  background:
+    radial-gradient(60% 70% at 12% 8%, rgba(140, 84, 255, .55), transparent 70%),
+    radial-gradient(50% 60% at 92% 0%, rgba(84, 66, 255, .5), transparent 70%),
+    radial-gradient(55% 60% at 88% 88%, rgba(222, 78, 196, .3), transparent 70%),
+    linear-gradient(180deg, #5632c8 0%, #40219f 36%, #24116f 72%, #190b53 100%);
+}
+.signs i {
+  position: absolute; font: 600 clamp(38px, 5vw, 76px)/1 var(--mono); letter-spacing: -.05em; color: rgb(196, 174, 255); opacity: .15;
+  transform: rotate(var(--r)); animation: drift 16s ease-in-out infinite alternate; animation-delay: var(--d);
+}
+.signs .math { font-family: "STIX Two Text", "Times New Roman", serif; font-style: italic; font-weight: 400; font-size: clamp(52px, 6.6vw, 104px); }
+.signs i:nth-child(1) { left: 11%; top: 17%; --r: -12deg; --d: -2s; }
+.signs i:nth-child(2) { left: 4%; top: 8%; --r: 12deg; --d: -9s; }
+.signs i:nth-child(3) { right: 4%; top: 36%; --r: -6deg; --d: -5s; }
+.signs i:nth-child(4) { left: 12%; top: 7%; --r: 5deg; --d: -12s; }
+.signs i:nth-child(5) { right: 10%; top: 28%; --r: -6deg; --d: -7s; }
+.signs i:nth-child(6) { left: 5%; top: 44%; --r: 8deg; --d: -14s; }
+.signs i:nth-child(7) { right: 6%; top: 15%; --r: 10deg; --d: -3s; }
+.signs i:nth-child(8) { right: 13%; top: 7%; --r: 8deg; --d: -10s; }
+.signs i:nth-child(9) { right: 3%; top: 62%; --r: 10deg; --d: -6s; }
+.signs i:nth-child(10) { left: 9%; top: 31%; --r: 10deg; --d: -4s; }
+@keyframes drift { from { transform: translate(-8px, -7px) rotate(var(--r)); } to { transform: translate(9px, 8px) rotate(calc(var(--r) + 5deg)); } }
+
+.bar { position: relative; display: flex; padding: 20px var(--side); font-size: 17px; }
+.brand { display: flex; align-items: center; gap: 11px; font-weight: 700; font-size: 20px; letter-spacing: -.015em; text-decoration: none; }
+.brand img { border-radius: 8px; box-shadow: 0 2px 10px rgba(10, 4, 50, .35); }
+
+.title { position: relative; display: inline-block; margin: clamp(26px, 5vh, 56px) 0 0; padding: .3em .52em .36em; font-size: min(9.4vw, clamp(38px, 6.6vw, 84px)); }
+h1 { font-size: 1em; }
+h1 em {
+  background: var(--amber); -webkit-background-clip: text; background-clip: text; color: transparent;
+  letter-spacing: -.018em; padding: 0 .04em .16em; margin: 0 -.04em -.16em;
+}
+.frame { position: absolute; inset: 0; pointer-events: none; }
+.frame svg { position: absolute; top: .06em; height: calc(100% - .12em); width: .3em; overflow: visible; fill: none; stroke: #fff; stroke-width: .115em; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 4px 10px rgba(10, 4, 50, .35)); }
+.frame path { vector-effect: non-scaling-stroke; }
+.frame .left { left: .06em; }
+.frame .right { right: .06em; }
+.spark { position: absolute; left: 50%; top: 50%; width: 1.7em; height: 1.7em; margin: -.85em; opacity: 0; }
+
+.pitch { position: relative; padding: 0 22px; }
+.pitch p { max-width: 33em; margin: 22px auto 10px; font-size: clamp(18px, 1.7vw, 21px); line-height: 1.45; color: rgba(255, 255, 255, .88); text-wrap: balance; }
+.pitch small { display: block; margin-top: 0; font-size: 15px; color: rgba(255, 255, 255, .72); }
+
+.stage { position: relative; width: min(1120px, 100vw - 44px); margin: clamp(36px, 5vh, 56px) auto 0; aspect-ratio: 1120 / 610; }
+.ipad { position: absolute; left: 0; top: 0; width: 86%; }
+.ipad::before { content: ""; position: absolute; inset: 3% 2%; border-radius: 6%; box-shadow: 0 30px 80px rgba(8, 3, 40, .65); }
+.ipad video { position: absolute; left: 4.13%; top: 5.13%; width: 91.74%; height: 89.75%; border-radius: 1.6%; background: #fff; object-fit: cover; }
+.ipad img { position: relative; width: 100%; }
+.iphone { position: absolute; right: 0; top: 19%; width: 23.5%; filter: drop-shadow(0 26px 46px rgba(8, 3, 40, .6)); }
+
+/* The page opens as a cell runs: the star turns in the brackets, then they
+   open over the title. */
+@media (prefers-reduced-motion: no-preference) {
+  .title .frame { animation: open .95s .62s var(--quint) backwards; }
+  h1 { animation: unveil .95s .62s var(--quint) backwards; }
+  .spark { animation: spark .78s linear; }
+  .pitch p, .pitch small, .bar { animation: appear .8s 1s ease-out backwards; }
+  .ipad { animation: rise 1.2s .75s var(--quint) backwards; }
+  .iphone { animation: rise 1.2s .95s var(--quint) backwards; }
+}
+@media (prefers-reduced-motion: reduce) { .signs i { animation: none; } }
+@keyframes open { from { inset: calc(50% - .92em) calc(50% - .86em); } }
+@keyframes unveil { from { clip-path: inset(0 50%); opacity: 0; } 35% { opacity: 1; } to { clip-path: inset(0 -.2em); } }
+@keyframes spark { from { opacity: 1; transform: rotate(0); } 78% { opacity: 1; transform: rotate(180deg) scale(1); } to { opacity: 0; transform: rotate(210deg) scale(0); } }
+@keyframes appear { from { opacity: 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(90px); } }
+
+/* ---- Cells ---- */
+main { overflow-x: clip; padding: clamp(72px, 10vw, 136px) var(--side) 0; }
+.cells { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(72px, 9vw, 120px) 48px; margin-bottom: clamp(96px, 12vw, 168px); }
+/* Of two cells side by side the scenes begin on one line. */
+.cell { --mark: 62px; --space: 18px; display: grid; grid-row: span 2; grid-template: subgrid / var(--mark) minmax(0, 1fr); gap: 0 var(--space); }
+.cell h2 { padding-top: 9px; font-size: clamp(31px, 3.3vw, 42px); }
+.cell p { padding: 12px 0 28px; color: var(--muted); }
+.mark { width: var(--mark); height: var(--mark); display: grid; place-items: center; color: var(--violet); -webkit-tap-highlight-color: transparent; }
+.mark > * { grid-area: 1 / 1; }
+.mark svg { width: 100%; height: 100%; fill: currentColor; }
+.mark .turn { width: 118%; height: 118%; opacity: 0; }
+.mark .play { width: 40%; height: 40%; opacity: 0; transition: opacity .15s; }
+.mark b { font: 800 34px/1 var(--round); background: linear-gradient(180deg, #ffa83a, #ef6f14); -webkit-background-clip: text; background-clip: text; color: transparent; transition: opacity .15s; }
+[data-state=idle] .mark b { opacity: 0; }
+[data-state=running] .mark b { opacity: 0; }
+[data-state=running] .mark .turn { opacity: 1; animation: turn .85s cubic-bezier(.5, 0, .3, 1); }
+@keyframes turn { from { transform: rotate(0); } to { transform: rotate(240deg); } }
+@media (hover: hover) {
+  [data-state=done] .mark:hover .play { opacity: 1; }
+  [data-state=done] .mark:hover b { opacity: 0; }
+}
+
+/* Every cell shows the same iPhone in the same place, over the violet of the
+   title and of the App Store page. The lights of two neighbours meet, and each
+   cell has signs of its own beside the iPhone. The scene plays step by step: the screens lie
+   over each other, the first on top, and each step takes one away. */
+.scene { --phone: 61%; grid-column: 1 / -1; position: relative; aspect-ratio: 1000 / 1106; border-radius: 28px; overflow: hidden; isolation: isolate; container-type: inline-size;
+  background: radial-gradient(75% 62% at var(--violet-light), rgba(152, 98, 255, .8), transparent 72%), radial-gradient(70% 55% at var(--pink-light), rgba(222, 78, 196, .42), transparent 72%), linear-gradient(180deg, #5733ca, #3a1d98 55%, #24116f); }
+[data-cell="1"] .scene { --violet-light: 6% 4%; --pink-light: 104% 88%; }
+[data-cell="2"] .scene { --violet-light: 96% 6%; --pink-light: -4% 88%; }
+[data-cell="3"] .scene { --violet-light: 100% 20%; --pink-light: 0% 100%; }
+[data-cell="4"] .scene { --violet-light: 0% 20%; --pink-light: 100% 100%; }
+[data-cell="5"] .scene { --violet-light: 4% 70%; --pink-light: 104% 6%; }
+[data-cell="6"] .scene { --violet-light: 98% 74%; --pink-light: -4% 6%; }
+.sign { position: absolute; left: calc((100% - var(--phone)) / 4); translate: -50% 0; font: 600 10cqw/1 var(--mono); letter-spacing: -.05em; white-space: nowrap; color: rgb(204, 186, 255); opacity: .26; transform: rotate(var(--r)); }
+.sign.right { left: auto; right: calc((100% - var(--phone)) / 4); translate: 50% 0; }
+.sign.math { font: italic 400 14cqw/1 "STIX Two Text", "Times New Roman", serif; }
+@media (prefers-reduced-motion: no-preference) { .sign { animation: float 16s ease-in-out infinite alternate paused; } .live .sign { animation-play-state: running; } }
+@keyframes float { from { transform: translate(-1cqw, -1.2cqw) rotate(var(--r)); } to { transform: translate(1cqw, 1.4cqw) rotate(calc(var(--r) + 5deg)); } }
+.phone { position: absolute; left: calc(50% - var(--phone) / 2); bottom: 0; width: var(--phone); aspect-ratio: 760 / 1293; }
+.phone::before { content: ""; position: absolute; inset: 1.5% 3% -10%; border-radius: 16% / 9.5%; box-shadow: 0 10px 60px 6px rgba(20, 5, 70, .55); }
+.phone img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .35s ease-out; }
+.phone img:first-child { opacity: 1; }
+[data-step="0"] :is(.s0, .s1, .s2), [data-step="1"] :is(.s1, .s2), [data-step="2"] .s2 { opacity: 1; }
+.finger { position: absolute; width: 46px; height: 46px; margin: -23px; border-radius: 50%; background: rgba(43, 21, 133, .3); box-shadow: 0 0 0 3px rgba(255, 255, 255, .85), 0 6px 18px rgba(10, 4, 50, .4); opacity: 0; }
+[data-tap="1"] [data-finger="1"], [data-tap="2"] [data-finger="2"] { animation: finger .8s; }
+@keyframes finger { 0% { opacity: 0; transform: scale(1.5); } 40%, 50% { opacity: 1; transform: scale(1); } 62% { opacity: 1; transform: scale(.8); } 100% { opacity: 0; transform: scale(1.05); } }
+/* Covers by_day.m and gives it back letter by letter, with the cursor. */
+.typing { position: absolute; left: 25.1%; right: 59.8%; top: 47.7%; height: 2.6%; border-left: 1.5px solid #4d42a8; background: #efeff0; opacity: 0; }
+.typing::after { content: ""; position: absolute; right: 0; top: -7%; bottom: 0; width: .74cqw; background: inherit; }
+[data-step="1"] .typing { opacity: 1; }
+.live[data-step="1"] .typing { animation: type 1.2s .35s steps(8) both; }
+@keyframes type { to { left: 39.3%; } }
+
+/* ---- Free and Pro ---- */
+.plans { padding-bottom: clamp(88px, 11vw, 150px); }
+.whole { white-space: nowrap; }
+.end .on-desktop { display: block; }
+.plans h2, .lead { text-align: center; }
+.lead { margin-top: 14px; font-size: 21px; color: var(--muted); }
+.columns { display: grid; grid-template-columns: 1fr 1.25fr; gap: 24px; margin-top: clamp(32px, 4.5vw, 60px); }
+.plan { padding: clamp(26px, 3.4vw, 44px); border-radius: 28px; box-shadow: inset 0 0 0 1px var(--rule); }
+.plan h3 { font-size: 21px; font-weight: 700; letter-spacing: -.01em; }
+.price { margin: 4px 0 24px; font-size: 48px; font-weight: 800; letter-spacing: -.032em; line-height: 1.15; }
+.price span { font-size: 19px; font-weight: 500; letter-spacing: 0; opacity: .85; white-space: nowrap; }
+.plan li { position: relative; padding: 0 0 12px 32px; }
+.plan li::before { content: ""; position: absolute; left: 4px; top: .42em; width: 15px; height: 8px; border: solid var(--violet); border-width: 0 0 3px 3px; border-radius: 1px; transform: rotate(-45deg); }
+.pro { color: #fff; box-shadow: none; background: radial-gradient(80% 90% at 90% 0%, rgba(140, 84, 255, .75), transparent), linear-gradient(180deg, #4b2bbd, #2a1580); }
+.pro li::before { border-color: #ffc25f; }
+.pro small { display: block; margin-top: 8px; font-size: 15px; color: rgba(255, 255, 255, .75); }
+
+/* ---- End ---- */
+.end { padding: clamp(72px, 9vw, 120px) 22px calc(36px + env(safe-area-inset-bottom)); color: #fff; text-align: center; background: radial-gradient(60% 80% at 15% 100%, rgba(84, 66, 255, .45), transparent 70%), radial-gradient(50% 70% at 88% 10%, rgba(222, 78, 196, .22), transparent 70%), linear-gradient(180deg, #40219f, #24116f 55%, #12083f); }
+.qr { display: block; width: 184px; margin: 0 auto 36px; padding: 10px; border-radius: 22px; background: #fff; box-shadow: 0 18px 50px rgba(10, 4, 50, .4); }
+.qr svg { width: 100%; fill: var(--night); shape-rendering: crispEdges; }
+.end p { max-width: 32em; margin: 16px auto 14px; color: rgba(255, 255, 255, .86); text-wrap: balance; }
+.links { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 30px; margin-top: clamp(64px, 8vw, 104px); font-size: 16px; }
+.links a { padding: 8px 0; color: rgba(255, 255, 255, .85); text-decoration: none; }
+.links a:hover { color: #fff; text-decoration: underline; }
+.end small { display: block; max-width: 62em; margin: 12px auto 0; text-wrap: balance; font-size: 14px; color: rgba(255, 255, 255, .65); }
+
+/* ---- Smaller screens ---- */
+@media (max-width: 820px) {
+  body { font-size: 18px; }
+  .cells { grid-template-columns: minmax(0, 560px); justify-content: center; }
+  .columns { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .signs i:nth-child(n+4):nth-child(-n+5), .signs i:nth-child(7), .signs i:nth-child(8), .signs i:nth-child(10) { display: none; }
+  .signs i:nth-child(1) { left: 6%; top: 36%; } .signs i:nth-child(3) { top: 44%; } .signs i:nth-child(6) { top: 62%; }
+  .stage { width: 100%; aspect-ratio: auto; height: min(98vw, 420px); }
+  .ipad { display: none; }
+  .iphone { left: 50%; right: auto; top: 0; width: min(72vw, 310px); margin-left: calc(min(72vw, 310px) / -2); }
+  .cell { --mark: 48px; --space: 12px; }
+  .cell h2 { padding-top: 6px; font-size: clamp(27px, 7.9vw, 32px); }
+  .cell p { margin-left: calc(-1 * var(--mark) - var(--space)); padding: 12px 0 22px; }
+  .mark b { font-size: 27px; }
+  .scene { --phone: 74%; aspect-ratio: 1000 / 1316; border-radius: 24px; }
+  .sign { font-size: 7.6cqw; } .sign.math { font-size: 10.5cqw; }
+  .finger { width: 38px; height: 38px; margin: -19px; }
+  .plans { padding-bottom: 72px; }
+  .end { padding-top: 64px; }
+  .links { margin-top: 48px; }
+  .price span { display: block; }
+}
+/* A code on the phone that should scan it helps no one. */
+@media (hover: none) and (max-width: 1400px), (max-width: 640px) {
+  .qr, .end .on-desktop { display: none; }
+}
