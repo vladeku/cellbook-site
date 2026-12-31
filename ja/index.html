@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>iPhone・iPadでJupyter Notebookをオフライン実行｜Cellbook</title>
+<meta name="description" content="iPhoneやiPadでipynbファイルを開き、オフラインでPythonを実行できます。Python 3.14、numpy、pandas、matplotlibを内蔵。無料で、ノートブックの数も実行回数も無制限です。">
+<link rel="canonical" href="https://cellbook.app/ja/">
+<!-- twins -->
+<link rel="alternate" hreflang="en" href="https://cellbook.app/">
+<link rel="alternate" hreflang="ja" href="https://cellbook.app/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cellbook.app/zh/">
+<link rel="alternate" hreflang="ko" href="https://cellbook.app/ko/">
+<link rel="alternate" hreflang="x-default" href="https://cellbook.app/">
+<!-- /twins -->
+<meta name="apple-itunes-app" content="app-id=6845964782">
+<meta name="theme-color" content="#5632c8">
+<link rel="icon" href="/media/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/media/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="Cellbook">
+<meta property="og:url" content="https://cellbook.app/ja/">
+<meta property="og:title" content="Cellbook：iPhoneとiPadでJupyterノートブックを実行">
+<meta property="og:description" content="Python、numpy、pandas、matplotlibがiPhoneやiPadの中で動きます。インターネット接続は要りません。">
+<meta property="og:image" content="https://cellbook.app/media/ja/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/home.css">
+<script src="/home.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://cellbook.app/#organization",
+      "name": "Cellbook",
+      "url": "https://cellbook.app/",
+      "logo": "https://cellbook.app/media/apple-touch-icon.png",
+      "email": "support@cellbook.app"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cellbook.app/ja/#webpage",
+      "name": "iPhone・iPadでJupyter Notebookをオフライン実行",
+      "url": "https://cellbook.app/ja/",
+      "inLanguage": "ja",
+      "publisher": {
+        "@id": "https://cellbook.app/#organization"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://cellbook.app/#app",
+      "name": "Cellbook",
+      "alternateName": "Jupyter対応Pythonノート: Cellbook",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "iOS 26, iPadOS 26",
+      "url": "https://cellbook.app/ja/",
+      "installUrl": "https://apps.apple.com/jp/app/id6845964782",
+      "sameAs": "https://apps.apple.com/jp/app/id6845964782",
+      "image": "https://cellbook.app/media/ja/og.jpg",
+      "description": "iPhoneやiPadでipynbファイルを開き、オフラインでPythonを実行できます。Python 3.14、numpy、pandas、matplotlibを内蔵。無料で、ノートブックの数も実行回数も無制限です。",
+      "featureList": [
+        "Jupyterノートブック（.ipynb）を端末の中でオフライン実行",
+        "Python 3.14、numpy、pandas、matplotlib、seaborn、plotlyを内蔵",
+        "「ファイル」アプリ、iCloud Drive、GitHubやColabのリンクからノートブックを開く",
+        "ノートブックと同じフォルダのCSVやExcelファイルを読み込む",
+        "よくあるPythonのエラーを自動修正",
+        "Cellbook Proでscikit-learn、scipy、statsmodels、XGBoostを使用"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Cellbook",
+          "price": "0",
+          "priceCurrency": "JPY"
+        },
+        {
+          "@type": "Offer",
+          "name": "Cellbook Pro（買い切り）",
+          "price": "1190",
+          "priceCurrency": "JPY"
+        }
+      ],
+      "publisher": {
+        "@id": "https://cellbook.app/#organization"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="amber" x1="0" y1="316" x2="0" y2="708" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFCB5E"/><stop offset="1" stop-color="#FF8F3F"/></linearGradient>
+    <symbol id="brackets" viewBox="172 172 680 680"><rect x="172" y="172" width="90" height="680" rx="45"/><rect x="172" y="172" width="176" height="90" rx="45"/><rect x="172" y="762" width="176" height="90" rx="45"/><rect x="762" y="172" width="90" height="680" rx="45"/><rect x="676" y="172" width="176" height="90" rx="45"/><rect x="676" y="762" width="176" height="90" rx="45"/></symbol>
+    <symbol id="star" viewBox="172 172 680 680"><path fill="url(#amber)" d="M558 362L558 662A46 46 0 0 1 466 662L466 362A46 46 0 0 1 558 362ZM664.9 476.84L405.1 626.84A46 46 0 0 1 359.1 547.16L618.9 397.16A46 46 0 0 1 664.9 476.84ZM618.9 626.84L359.1 476.84A46 46 0 0 1 405.1 397.16L664.9 547.16A46 46 0 0 1 618.9 626.84Z"/></symbol>
+  </defs>
+</svg>
+
+<header class="hero">
+  <div class="signs" aria-hidden="true">
+    <i>np</i><i>%</i><i class="math">∑</i><i>{ }</i><i>def</i><i class="math">β</i><i>#</i><i>pd</i><i class="math">λ</i><i>@</i>
+  </div>
+
+  <nav class="bar">
+    <a class="brand" href="/ja/"><img src="/media/icon.svg" width="34" height="34" alt="">Cellbook</a>
+    <!-- languages --><button class="language" type="button" popovertarget="languages"><img class="flag" src="/media/flags/jp.svg" width="21" height="14" alt="">日本語</button><nav class="languages" id="languages" popover aria-label="言語"><a href="/" hreflang="en" lang="en"><span><img class="flag" src="/media/flags/us.svg" width="21" height="14" alt="">English</span></a><a href="/ja/" hreflang="ja" lang="ja" aria-current="page"><span><img class="flag" src="/media/flags/jp.svg" width="21" height="14" alt="">日本語</span></a><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans"><span><img class="flag" src="/media/flags/cn.svg" width="21" height="14" alt="">简体中文</span></a><a href="/ko/" hreflang="ko" lang="ko"><span><img class="flag" src="/media/flags/kr.svg" width="21" height="14" alt="">한국어</span></a></nav><!-- /languages -->
+  </nav>
+
+  <div class="title">
+    <span class="frame" aria-hidden="true"><i></i><i></i></span>
+    <svg class="spark" aria-hidden="true"><use href="#star"/></svg>
+    <h1><em>Jupyter</em>が<br>iPhoneとiPadで動く</h1>
+  </div>
+
+  <div class="pitch">
+    <p>ipynbファイルを開き、セルを書き換えて実行できます。Python、numpy、pandas、matplotlibはアプリに入っていて、オフラインで動きます。</p>
+    <a class="store" href="https://apps.apple.com/jp/app/id6845964782"><img src="/media/ja/app-store.svg" width="163" height="60" alt="App Storeからダウンロード"></a>
+    <small>無料。iOS 26以降またはiPadOS 26以降が必要です。</small>
+  </div>
+
+  <div class="stage">
+    <div class="ipad">
+      <video muted loop playsinline preload="none" poster="/media/ipad-poster.webp" width="1520" height="1140" aria-label="iPadで動くCellbookの動画。グラフとヒートマップを描き、自動修正でエラーを直し、3つのニューラルネットワークを学習させます。"><source src="/media/ipad.mp4" type="video/mp4"></video>
+      <img src="/media/ipad-frame.webp" width="2000" height="1533" alt="">
+    </div>
+    <img class="iphone" src="/media/ja/iphone-penguins.webp" width="760" height="1551" alt="iPhoneのCellbookで開いたノートブック「ペンギン」。seabornのコードと、実行結果の散布図。" fetchpriority="high">
+  </div>
+</header>
+
+<main>
+  <div class="cells" data-again="セル%をもう一度実行">
+    <section class="cell" data-cell="1">
+      <div class="head">
+        <h2><em>オフライン</em>対応。<wbr>飛行機の<wbr>中でも<wbr>使える</h2>
+        <p>PythonはiPhoneやiPadの中で動きます。設定でネットワーク接続をオンにしないかぎり、コードがインターネットに接続することはありません。ノートブックは、自分で選んだフォルダに保存されます。</p>
+      </div>
+      <div class="scene" data-step="3" role="img" aria-label="iPhoneを機内モードにして、ノートブック「回帰分析」のセルを実行します。レストランのチップ244件の散布図と回帰直線が表示されます。">
+        <i class="sign left math" style="top:15%;--r:-8deg">β</i>
+        <i class="sign right math" style="top:64%;--r:8deg">Σ</i>
+        <div class="phone">
+          <img src="/media/ja/cell-1.webp" width="760" height="1293" loading="lazy" alt="">
+          <img class="s2" src="/media/ja/cell-1-2.webp" width="760" height="1293" loading="lazy" alt="">
+          <img class="s1" src="/media/ja/cell-1-1.webp" width="760" height="1293" loading="lazy" alt="">
+          <img class="s0" src="/media/ja/cell-1-0.webp" width="760" height="1293" loading="lazy" alt="">
+          <i class="finger" data-finger="1" style="left:13.44%;top:49.81%"></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="cell" data-cell="2">
+      <div class="head">
+        <h2><em>pandas</em>内蔵、<wbr>インストール<wbr>不要</h2>
+        <p>Python 3.14も、画面に表示されているパッケージも、そのほか数十種類のパッケージも、アプリに入っています。pipで追加する必要はありません。</p>
+      </div>
+      <div class="scene" data-step="3" role="img" aria-label="iPhoneのノートブックでnumpy、pandas、matplotlib、scipy、sklearnを読み込み、ワイン178点をアルコール度数と色相の散布図に描きます。点は3つの品種ごとに色分けされています。">
+        <i class="sign left" style="top:58%;--r:-10deg">np</i>
+        <i class="sign right" style="top:13%;--r:9deg">pd</i>
+        <div class="phone">
+          <img src="/media/ja/cell-2.webp" width="760" height="1293" loading="lazy" alt="">
+          <img class="s2" src="/media/ja/cell-2-2.webp" width="760" height="1293" loading="lazy" alt="">
+          <img class="s1" src="/media/ja/cell-2-1.webp" width="760" height="1293" loading="lazy" alt="">
+          <img class="s0" src="/media/ja/cell-2-0.webp" width="760" height="1293" loading="lazy" alt="">
+          <i class="finger" data-finger="1" style="left:51.97%;top:12.74%"></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="cell" data-cell="3">
+      <div class="head">
+        <h2>ワンタップで<wbr><em>エラーを<wbr>修正</em></h2>
+        <p>自動修正が、列名の打ち間違いや実行し忘れたセルを見つけて、修正案を表示します。内容を確認してから、コードに反映できます。</p>
+      </div>
+      <div class="scene" data-step="1" role="img" aria-label="iPhoneで実行したセルが、KeyError: 'totl_bill'で止まります。自動修正がtotal_billへの修正案を表示し、「修正して実行」をタップすると、19.79と出力されます。">
+        <i class="sign left" style="top:12%;--r:-8deg">[]</i>
+        <i class="sign right" style="top:66%;--r:8deg">!=</i>
+        <div class="phone">
+          <img src="/media/ja/cell-3.webp" width="760" height="1293" loading="lazy" alt="">
+          <img class="s1" src="/media/ja/cell-3-1.webp" width="760" height="1293" loading="lazy" alt="">
+          <img class="s0" src="/media/ja/cell-3-0.webp" width="760" height="1293" loading="lazy" alt="">
+          <i class="finger" data-finger="1" style="left:13.44%;top:55.44%"></i>
+          <i class="finger" data-finger="2" style="left:34.3%;top:84.4%"></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="cell" data-cell="4">
+      <div class="head">
+        <h2><em>Python用のキー</em>と<wbr>コード補完</h2>
+        <p>キーボードの上に、Tab、かっこ、実行のキーが並びます。入力中は、変数名や関数名の候補も表示されます。iPadに外付けキーボードをつなぐと、<span class="whole">Shift + Return</span>でセルを実行できます。</p>
+      </div>
+      <div class="scene" data-step="2" role="img" aria-label="iPhoneでby_day.mと入力すると、Python用のキーの上にmax、mean、median、minの候補が並びます。meanをタップするとby_day.mean()が入力されます。">
+        <i class="sign left" style="top:62%;--r:8deg">()</i>
+        <i class="sign right" style="top:14%;--r:-9deg">=</i>
+        <div class="phone">
+          <img src="/media/ja/cell-4.webp" width="760" height="1293" loading="lazy" alt="">
+          <img class="s2" src="/media/ja/cell-4-2.webp" width="760" height="1293" loading="lazy" alt="">
+          <img class="s1" src="/media/ja/cell-4-1.webp" width="760" height="1293" loading="lazy" alt="">
+          <img class="s0" src="/media/ja/cell-4-0.webp" width="760" height="1293" loading="lazy" alt="">
+          <i class="typing"></i>
+          <i class="finger" data-finger="1" style="left:42.4%;top:48.86%"></i>
+          <i class="finger" data-finger="2" style="left:24.6%;top:70.3%"></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="cell" data-cell="5">
+      <div class="head">
+        <h2><em>ipynb</em>も<wbr>CSVも<wbr>読み込める</h2>
+        <p>CSVをノートブックと同じフォルダに入れると、ファイル名で読み込めます。ノートブックは「ファイル」アプリやiCloud Driveから開けます。GitHubやColabのリンクをペーストして開くこともできます。PCのJupyterで開いても、同じセルと出力が表示されます。</p>
+      </div>
+      <div class="scene" data-step="3" role="img" aria-label="iPhoneのノートブック「売上」。pandasでsales.csvを読み込んで最初の数行を表示し、seabornで3つの地域の月別売上をグラフにします。">
+        <i class="sign left" style="top:16%;--r:-9deg">df</i>
+        <i class="sign right" style="top:60%;--r:8deg">{}</i>
+        <div class="phone">
+          <img src="/media/ja/cell-5.webp" width="760" height="1293" loading="lazy" alt="">
+          <img class="s2" src="/media/ja/cell-5-2.webp" width="760" height="1293" loading="lazy" alt="">
+          <img class="s1" src="/media/ja/cell-5-1.webp" width="760" height="1293" loading="lazy" alt="">
+          <img class="s0" src="/media/ja/cell-5-0.webp" width="760" height="1293" loading="lazy" alt="">
+          <i class="finger" data-finger="1" style="left:51.97%;top:12.74%"></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="cell" data-cell="6">
+      <div class="head">
+        <h2>scikit-learnで<wbr><em>モデルを<wbr>学習</em></h2>
+        <p>このセルでは、300個のデータ点で小さなニューラルネットワークを学習させ、2つのグループの境界線を描いています。<span class="whole">scikit-learn</span>はCellbook Proで使えます。</p>
+      </div>
+      <div class="scene" data-step="2" role="img" aria-label="iPhoneのセルで、32ニューロンの層を2つ持つニューラルネットワークを学習させます。正解率97.7%と表示され、2つのグループの間に滑らかな境界線が描かれます。">
+        <i class="sign left math" style="top:60%;--r:-8deg">λ</i>
+        <i class="sign right math" style="top:15%;--r:9deg">θ</i>
+        <div class="phone">
+          <img src="/media/ja/cell-6.webp" width="760" height="1293" loading="lazy" alt="">
+          <img class="s1" src="/media/ja/cell-6-1.webp" width="760" height="1293" loading="lazy" alt="">
+          <img class="s0" src="/media/ja/cell-6-0.webp" width="760" height="1293" loading="lazy" alt="">
+          <i class="finger" data-finger="1" style="left:51.97%;top:12.74%"></i>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="plans" id="pro">
+    <h2>無料。<wbr>ノートブックの数も<wbr>実行回数も<wbr>無制限</h2>
+    <p class="lead">Proでは、科学計算や機械学習のパッケージと、追加の機能を使えます。</p>
+    <div class="columns">
+      <div class="plan">
+        <h3>Cellbook</h3>
+        <p class="price">無料</p>
+        <ul>
+          <li>Python 3.14、numpy、pandas、matplotlib、seaborn、plotly
+          <li>「ファイル」アプリ、iCloud Drive、リンクからノートブックを開く
+          <li>ノートブックの印刷、ipynbファイルの共有
+          <li>自動修正は合計3回まで
+        </ul>
+      </div>
+      <div class="plan pro">
+        <h3>Cellbook Pro</h3>
+        <p class="price">¥1,190から <span>買い切り</span></p>
+        <ul>
+          <li>scikit-learn、scipy、statsmodels、sympy、XGBoost、LightGBM、Astropy、Biopythonなど
+          <li>PDFとWebページへの書き出し
+          <li>自動修正は回数無制限
+        </ul>
+        <small>日本のApp Storeでの価格です。</small>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="end">
+  <a class="qr" href="https://apps.apple.com/jp/app/id6845964782" aria-label="App StoreのCellbook">
+<svg viewBox="0 0 31 31"><path d="M1 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM12 1h1v1h-1zM16 1h1v1h-1zM17 1h1v1h-1zM18 1h1v1h-1zM19 1h1v1h-1zM20 1h1v1h-1zM23 1h1v1h-1zM24 1h1v1h-1zM25 1h1v1h-1zM26 1h1v1h-1zM27 1h1v1h-1zM28 1h1v1h-1zM29 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM9 2h1v1h-1zM12 2h1v1h-1zM15 2h1v1h-1zM16 2h1v1h-1zM19 2h1v1h-1zM23 2h1v1h-1zM29 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM7 3h1v1h-1zM10 3h1v1h-1zM14 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM19 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM23 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM27 3h1v1h-1zM29 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM7 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM13 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM23 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM29 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM7 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM18 5h1v1h-1zM20 5h1v1h-1zM23 5h1v1h-1zM25 5h1v1h-1zM26 5h1v1h-1zM27 5h1v1h-1zM29 5h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM15 6h1v1h-1zM17 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM23 6h1v1h-1zM29 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM24 7h1v1h-1zM25 7h1v1h-1zM26 7h1v1h-1zM27 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM9 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM19 8h1v1h-1zM20 8h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM23 9h1v1h-1zM26 9h1v1h-1zM28 9h1v1h-1zM29 9h1v1h-1zM2 10h1v1h-1zM6 10h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM17 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM23 10h1v1h-1zM25 10h1v1h-1zM29 10h1v1h-1zM1 11h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM6 11h1v1h-1zM7 11h1v1h-1zM8 11h1v1h-1zM10 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM15 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM18 11h1v1h-1zM22 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM27 11h1v1h-1zM28 11h1v1h-1zM2 12h1v1h-1zM3 12h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM12 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM29 12h1v1h-1zM1 13h1v1h-1zM2 13h1v1h-1zM4 13h1v1h-1zM6 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM11 13h1v1h-1zM17 13h1v1h-1zM18 13h1v1h-1zM24 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM6 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM18 14h1v1h-1zM19 14h1v1h-1zM20 14h1v1h-1zM23 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM29 14h1v1h-1zM2 15h1v1h-1zM5 15h1v1h-1zM7 15h1v1h-1zM9 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM20 15h1v1h-1zM23 15h1v1h-1zM27 15h1v1h-1zM28 15h1v1h-1zM29 15h1v1h-1zM1 16h1v1h-1zM2 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM25 16h1v1h-1zM28 16h1v1h-1zM1 17h1v1h-1zM2 17h1v1h-1zM3 17h1v1h-1zM4 17h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM17 17h1v1h-1zM20 17h1v1h-1zM21 17h1v1h-1zM22 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM2 18h1v1h-1zM3 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM11 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM22 18h1v1h-1zM24 18h1v1h-1zM26 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM1 19h1v1h-1zM3 19h1v1h-1zM4 19h1v1h-1zM6 19h1v1h-1zM7 19h1v1h-1zM12 19h1v1h-1zM13 19h1v1h-1zM18 19h1v1h-1zM21 19h1v1h-1zM22 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM24 20h1v1h-1zM27 20h1v1h-1zM2 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM7 21h1v1h-1zM8 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM14 21h1v1h-1zM16 21h1v1h-1zM17 21h1v1h-1zM18 21h1v1h-1zM19 21h1v1h-1zM20 21h1v1h-1zM21 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM9 22h1v1h-1zM11 22h1v1h-1zM14 22h1v1h-1zM15 22h1v1h-1zM18 22h1v1h-1zM19 22h1v1h-1zM21 22h1v1h-1zM25 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM29 22h1v1h-1zM1 23h1v1h-1zM2 23h1v1h-1zM3 23h1v1h-1zM4 23h1v1h-1zM5 23h1v1h-1zM6 23h1v1h-1zM7 23h1v1h-1zM9 23h1v1h-1zM10 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM23 23h1v1h-1zM25 23h1v1h-1zM26 23h1v1h-1zM28 23h1v1h-1zM1 24h1v1h-1zM7 24h1v1h-1zM9 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM16 24h1v1h-1zM17 24h1v1h-1zM19 24h1v1h-1zM21 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM28 24h1v1h-1zM29 24h1v1h-1zM1 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM5 25h1v1h-1zM7 25h1v1h-1zM10 25h1v1h-1zM11 25h1v1h-1zM12 25h1v1h-1zM13 25h1v1h-1zM15 25h1v1h-1zM18 25h1v1h-1zM21 25h1v1h-1zM22 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM27 25h1v1h-1zM29 25h1v1h-1zM1 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM7 26h1v1h-1zM9 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM15 26h1v1h-1zM16 26h1v1h-1zM18 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM25 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM1 27h1v1h-1zM3 27h1v1h-1zM4 27h1v1h-1zM5 27h1v1h-1zM7 27h1v1h-1zM9 27h1v1h-1zM10 27h1v1h-1zM15 27h1v1h-1zM17 27h1v1h-1zM19 27h1v1h-1zM21 27h1v1h-1zM22 27h1v1h-1zM24 27h1v1h-1zM27 27h1v1h-1zM29 27h1v1h-1zM1 28h1v1h-1zM7 28h1v1h-1zM10 28h1v1h-1zM13 28h1v1h-1zM14 28h1v1h-1zM15 28h1v1h-1zM16 28h1v1h-1zM19 28h1v1h-1zM21 28h1v1h-1zM22 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM28 28h1v1h-1zM1 29h1v1h-1zM2 29h1v1h-1zM3 29h1v1h-1zM4 29h1v1h-1zM5 29h1v1h-1zM6 29h1v1h-1zM7 29h1v1h-1zM9 29h1v1h-1zM10 29h1v1h-1zM11 29h1v1h-1zM14 29h1v1h-1zM15 29h1v1h-1zM17 29h1v1h-1zM18 29h1v1h-1zM20 29h1v1h-1zM21 29h1v1h-1zM24 29h1v1h-1zM28 29h1v1h-1z"/></svg>
+  </a>
+  <h2>最初のノートブックを<wbr>実行する</h2>
+  <p><span class="on-desktop">iPhoneかiPadのカメラでQRコードを読み取ると、App Storeが開きます。</span>アプリにはサンプルのノートブックが入っています。</p>
+  <a class="store" href="https://apps.apple.com/jp/app/id6845964782"><img src="/media/ja/app-store.svg" width="163" height="60" alt="App Storeからダウンロード"></a>
+  <!-- map -->
+<nav class="map" aria-label="サイトマップ">
+<div><h2>ツール</h2><a href="/ja/open-ipynb/#viewer">ipynbビューア</a><a href="/ja/packages/">Pythonパッケージ一覧</a></div>
+<div><h2>ブログ</h2><a href="/ja/jupyter-on-ipad/">iPadのPythonアプリ比較</a><a href="/ja/open-ipynb/">ipynbファイルの開き方</a></div>
+<div><h2>サポート・規約</h2><a href="/ja/support/">お問い合わせ</a><a href="/privacy/" hreflang="en">プライバシーポリシー（英語）</a><a href="/terms/" hreflang="en">利用規約（英語）</a></div>
+</nav>
+<!-- /map -->
+  <small>CellbookはProject Jupyterとは関係のない、独立したアプリです。</small>
+</footer>
+</body>
+</html>

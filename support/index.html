@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us · Cellbook</title>
+<meta name="description" content="How to reach Cellbook support, and answers to common questions: where your notebooks are, how to read data files, load data from the web, open a link and restore Pro.">
+<link rel="canonical" href="https://cellbook.app/support/">
+<!-- twins -->
+<link rel="alternate" hreflang="en" href="https://cellbook.app/support/">
+<link rel="alternate" hreflang="ja" href="https://cellbook.app/ja/support/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cellbook.app/zh/support/">
+<link rel="alternate" hreflang="ko" href="https://cellbook.app/ko/support/">
+<link rel="alternate" hreflang="x-default" href="https://cellbook.app/support/">
+<!-- /twins -->
+<meta property="og:site_name" content="Cellbook">
+<meta property="og:url" content="https://cellbook.app/support/">
+<meta property="og:title" content="Contact Us · Cellbook">
+<meta property="og:description" content="How to reach Cellbook support, and answers to common questions: where your notebooks are, how to read data files, load data from the web, open a link and restore Pro.">
+<meta property="og:image" content="https://cellbook.app/media/og.jpg">
+<link rel="icon" href="/media/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/media/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+<header><a href="/"><img src="/media/icon.svg" width="32" height="32" alt="">Cellbook</a><!-- languages --><button class="language" type="button" popovertarget="languages"><img class="flag" src="/media/flags/us.svg" width="21" height="14" alt="">English</button><nav class="languages" id="languages" popover aria-label="Language"><a href="/support/" hreflang="en" lang="en" aria-current="page"><span><img class="flag" src="/media/flags/us.svg" width="21" height="14" alt="">English</span></a><a href="/ja/support/" hreflang="ja" lang="ja"><span><img class="flag" src="/media/flags/jp.svg" width="21" height="14" alt="">日本語</span></a><a href="/zh/support/" hreflang="zh-Hans" lang="zh-Hans"><span><img class="flag" src="/media/flags/cn.svg" width="21" height="14" alt="">简体中文</span></a><a href="/ko/support/" hreflang="ko" lang="ko"><span><img class="flag" src="/media/flags/kr.svg" width="21" height="14" alt="">한국어</span></a></nav><!-- /languages --></header>
+
+<h1>Contact Us</h1>
+<p class="lead">In Cellbook, open Settings and tap Contact Support: the letter comes with your device, iOS version and a diagnostics log. Or write to <a href="mailto:support@cellbook.app">support@cellbook.app</a>. Tell us what you did, and attach the notebook if you can.</p>
+
+<h2>Common questions</h2>
+<div class="questions">
+<details>
+<summary><h3>Where are my notebooks?</h3></summary>
+<div class="answer">
+<p>In the Files app, in the Cellbook folder, unless you chose another one. You find that folder in iCloud Drive, or in On My iPhone if iCloud Drive is off.</p>
+<p>iOS deletes On My iPhone › Cellbook together with the app, so move your notebooks out before you delete it. The folder in iCloud Drive stays.</p>
+</div>
+</details>
+<details>
+<summary><h3>How does a notebook read a data file?</h3></summary>
+<div class="answer">
+<p>Put the file next to the notebook and read it by name, for example <code>pd.read_csv("data.csv")</code>. You can add it in the Files app or in the notebook: open Notebook Files from the ••• menu, or with the folder button on iPad, and tap +.</p>
+<p>For a notebook outside the Cellbook folder, iOS gives the app that one file. Tap Open the Notebook’s Folder in Notebook Files, and Python can read the files next to it.</p>
+</div>
+</details>
+<details>
+<summary><h3>How does Python load data from the web?</h3></summary>
+<div class="answer">
+<p>Turn on Network for Python in Settings, or tap Turn On and Run under the cell that needs the internet. You can then use <code>requests</code>, <code>urllib</code> and <code>pd.read_csv</code> with an https link.</p>
+<p>Code can also send data out, so run only notebooks you trust. <code>aiohttp</code> and other libraries that open their own connections don’t work.</p>
+</div>
+</details>
+<details>
+<summary><h3>Can I install packages with pip?</h3></summary>
+<div class="answer">
+<p>No. You can use the packages that come with the app, and <code>%pip install</code> loads one of those. To see them with their versions, open Settings › Packages in Cellbook.</p>
+</div>
+</details>
+<details>
+<summary><h3>How do I open a notebook from a link?</h3></summary>
+<div class="answer">
+<p>Tap the link button above your files and paste the address of an <code>.ipynb</code> file or of its page on GitHub, Gist, Colab, nbviewer, GitLab, Hugging Face, Google Drive or Dropbox. In Safari, you can share the page to Cellbook.</p>
+<p>If the notebook is private, download it in the browser and open the file.</p>
+</div>
+</details>
+<details>
+<summary><h3>I bought Pro, but a package is still locked</h3></summary>
+<div class="answer">
+<p>Run the cell again.</p>
+<p>On a new device, or after you reinstall Cellbook, open the app while you are online: it looks for your purchase at launch. If Pro stays locked, tap Get Pro and then Restore. Use the Apple Account you paid with.</p>
+</div>
+</details>
+<details>
+<summary><h3>How do I get a refund?</h3></summary>
+<div class="answer">
+<p>Apple handles refunds. Request one at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
+</div>
+</details>
+</div>
+</main>
+</body>
+</html>

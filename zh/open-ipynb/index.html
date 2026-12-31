@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<!-- No requests and no scripts but the site's own: a notebook can't send itself anywhere or run code here. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ipynb 文件怎么打开？手机、iPad 和电脑在线查看 · Cellbook</title>
+<meta name="description" content="在本页打开 ipynb 文件：手机、iPad 和电脑的浏览器都能显示其中的文字、代码、表格和图表，文件不会上传。还介绍怎样在 iPhone 和 iPad 上运行。">
+<link rel="canonical" href="https://cellbook.app/zh/open-ipynb/">
+<!-- twins -->
+<link rel="alternate" hreflang="en" href="https://cellbook.app/open-ipynb/">
+<link rel="alternate" hreflang="ja" href="https://cellbook.app/ja/open-ipynb/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cellbook.app/zh/open-ipynb/">
+<link rel="alternate" hreflang="ko" href="https://cellbook.app/ko/open-ipynb/">
+<link rel="alternate" hreflang="x-default" href="https://cellbook.app/open-ipynb/">
+<!-- /twins -->
+<meta name="apple-itunes-app" content="app-id=6845964782">
+<link rel="icon" href="/media/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/media/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="Cellbook">
+<meta property="og:url" content="https://cellbook.app/zh/open-ipynb/">
+<meta property="og:title" content="ipynb 文件怎么打开">
+<meta property="og:description" content="在本页打开 ipynb 文件：手机、iPad 和电脑的浏览器都能显示其中的文字、代码、表格和图表，文件不会上传。还介绍怎样在 iPhone 和 iPad 上运行。">
+<meta property="og:image" content="https://cellbook.app/media/zh/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/open-ipynb/viewer.css">
+<script src="/open-ipynb/marked.min.js" defer></script>
+<script src="/open-ipynb/viewer.js" type="module"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "ipynb 文件怎么打开",
+  "description": "在本页打开 ipynb 文件：手机、iPad 和电脑的浏览器都能显示其中的文字、代码、表格和图表，文件不会上传。还介绍怎样在 iPhone 和 iPad 上运行。",
+  "url": "https://cellbook.app/zh/open-ipynb/",
+  "mainEntityOfPage": "https://cellbook.app/zh/open-ipynb/",
+  "image": "https://cellbook.app/media/zh/og.jpg",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "inLanguage": "zh-Hans",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://cellbook.app/#organization",
+    "name": "Cellbook",
+    "url": "https://cellbook.app/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://cellbook.app/#organization",
+    "name": "Cellbook",
+    "url": "https://cellbook.app/"
+  },
+  "about": {
+    "@id": "https://cellbook.app/#app"
+  }
+}
+</script>
+</head>
+<body>
+<main>
+<header><a href="/zh/"><img src="/media/icon.svg" width="32" height="32" alt="">Cellbook</a><!-- languages --><button class="language" type="button" popovertarget="languages"><img class="flag" src="/media/flags/cn.svg" width="21" height="14" alt="">简体中文</button><nav class="languages" id="languages" popover aria-label="语言"><a href="/open-ipynb/" hreflang="en" lang="en"><span><img class="flag" src="/media/flags/us.svg" width="21" height="14" alt="">English</span></a><a href="/ja/open-ipynb/" hreflang="ja" lang="ja"><span><img class="flag" src="/media/flags/jp.svg" width="21" height="14" alt="">日本語</span></a><a href="/zh/open-ipynb/" hreflang="zh-Hans" lang="zh-Hans" aria-current="page"><span><img class="flag" src="/media/flags/cn.svg" width="21" height="14" alt="">简体中文</span></a><a href="/ko/open-ipynb/" hreflang="ko" lang="ko"><span><img class="flag" src="/media/flags/kr.svg" width="21" height="14" alt="">한국어</span></a></nav><!-- /languages --></header>
+
+<article>
+<h1>ipynb 文件<wbr>怎么打开</h1>
+<p class="updated"><time datetime="2026-12-30">2026 年 12 月 30 日</time>更新</p>
+<p class="lead">ipynb 是 Jupyter 笔记本（Jupyter Notebook）的文件格式。点下面的按钮选择文件，就能在本页查看文字、代码、表格和图表。要在 iPhone 或 iPad 上运行其中的 Python 代码，请用免费 App Cellbook 打开，不联网也能运行。</p>
+
+<section class="viewer" id="viewer" aria-labelledby="viewer-title" hidden>
+<h2 id="viewer-title">在本页查看笔记本</h2>
+<input class="viewer-input" id="viewer-file" type="file" accept=".ipynb,.json,.txt,application/octet-stream" aria-label="选择 ipynb 文件">
+<div class="pick-box">
+<label class="button" for="viewer-file">选择 ipynb 文件</label>
+<p><span class="drop-hint">也可以把文件拖到本页。</span>文件只在你的浏览器里打开，不会上传到服务器。</p>
+</div>
+<p class="viewer-message" id="viewer-message" role="alert"></p>
+<div class="viewer-open">
+<div class="viewer-bar"><strong id="viewer-name" tabindex="-1"></strong><label class="button" for="viewer-file">打开其他文件</label><button class="button" id="viewer-close" type="button">关闭</button></div>
+<div class="sheet" id="viewer-sheet"></div>
+<p class="viewer-end">要在 iPhone 或 iPad 上运行这个笔记本，请用 <a href="https://apps.apple.com/cn/app/id6845964782">Cellbook</a> 打开文件。App 免费，不联网也能用。</p>
+</div>
+</section>
+<noscript><p>要在本页打开文件，请先在浏览器中启用 JavaScript。</p></noscript>
+
+
+<h2>在 iPhone 和 iPad 上<wbr>打开“文件”App 或 iCloud 云盘里的 <span class="whole">ipynb 文件</span></h2>
+<ol>
+<li>从 App Store 安装 <a href="https://apps.apple.com/cn/app/id6845964782">Cellbook</a> 并打开，你会看到和“文件”App 相似的文件列表。
+<li>进入笔记本所在的文件夹，轻点 ipynb 文件。
+<li>轻点单元格旁的三角按钮，运行这个单元格。要依次运行所有单元格，请轻点屏幕顶部的“全部运行”按钮。
+</ol>
+<p>这样打开时，Cellbook 不会移动或拷贝文件，你的改动直接保存在原来的文件里。</p>
+
+<h2>打开微信或邮件里收到的 <wbr><span class="whole">ipynb 文件</span></h2>
+<ol>
+<li>文件在微信里：轻点文件，再轻点“用其他应用打开”。如果没有看到这一项，请先轻点右上角的“…”。文件在“邮件”或“信息”里：轻点附件，再轻点共享按钮。
+<li>选择“保存到‘文件’”，存到 iCloud 云盘或“我的 iPhone”（iPad 上是“我的 iPad”）里的“Cellbook”文件夹。如果没有这个文件夹，请先安装 Cellbook 并打开一次。
+<li>打开 Cellbook，轻点刚保存的文件。
+</ol>
+
+<h2>通过 GitHub 或 Colab 链接打开</h2>
+<ol>
+<li>拷贝笔记本页面的网址。Cellbook 支持 GitHub、Gist、Colab、nbviewer、GitLab、Hugging Face、Google 云端硬盘和 Dropbox 的链接。
+<li>在 Cellbook 中轻点文件列表上方的链接按钮，粘贴网址。
+</ol>
+<p>在 Safari 中，也可以通过共享菜单把当前页面发送到 Cellbook。非公开的笔记本，请先在浏览器中下载，再打开文件。</p>
+<p>在中国大陆，Colab、Google 云端硬盘、Dropbox、Hugging Face 和 Gist 通常无法直接访问，GitHub 有时也打不开。遇到这种情况，可以请发链接的人直接把 ipynb 文件发给你，再按上一节的步骤打开。</p>
+
+<h2>在电脑上打开和运行</h2>
+<p>在电脑上，可以用 JupyterLab 或 VS Code 打开并运行 ipynb 文件。用 VS Code 时，要先装好 Python，再安装 Python 扩展和 Jupyter 扩展。如果能访问 Google Colab，也可以登录 Google 账号，把文件上传到 Colab，在浏览器里运行。</p>
+
+<h2>在 Cellbook 中<wbr>怎么读取 CSV 文件？</h2>
+<p>把 CSV 和 ipynb 文件放在同一个文件夹，就能按文件名读取：<code>pd.read_csv("data.csv")</code>。你可以在“文件”App 里把 CSV 拷贝到这个文件夹，也可以在 Cellbook 中打开笔记本，再在“笔记本文件”中添加：iPhone 上从“•••”菜单打开，iPad 上轻点文件夹按钮。</p>
+<p>如果笔记本不在“Cellbook”文件夹里，请在“笔记本文件”中轻点“打开笔记本所在的文件夹”。之后，Python 就能读取同一文件夹里的文件。</p>
+
+<h2>不运行代码，<wbr>也能看内容吗？</h2>
+<p>可以。ipynb 文件里保存着上次运行的结果，所以在本页和 Cellbook 中，一打开就能看到图表和表格。本页不运行代码，也不从网上加载内容：交互式图表只显示一段说明，网络图片只显示链接。安装 Cellbook 后，在“文件”App 里也能预览笔记本。</p>
+
+<h2>ipynb 是什么文件？</h2>
+<p>ipynb 是 JSON 格式的文本文件，里面按单元格保存 Markdown 文字、代码和运行结果。普通的 .py 文件只有代码。ipynb 的<a href="https://nbformat.readthedocs.io/">格式规范</a>是公开的，Jupyter、VS Code、Colab 和 Cellbook 都能打开同一个文件。用记事本打开，看到的是原始 JSON。</p>
+
+<h2>ipynb 能转成 PDF 吗？</h2>
+<p>可以。Cellbook Pro 能把笔记本导出为 PDF 或网页。免费版能打印笔记本，也能共享 ipynb 文件。</p>
+</article>
+
+<div class="get">
+<p>Cellbook 免费，需要 iOS 26 或 iPadOS 26 及以上版本。</p>
+<a class="store" href="https://apps.apple.com/cn/app/id6845964782"><img src="/media/zh/app-store.svg" width="163" height="60" alt="在 App Store 下载"></a>
+</div>
+</main>
+
+<footer>
+<!-- map -->
+<nav class="map" aria-label="网站地图">
+<div><h2>工具</h2><a href="/zh/open-ipynb/#viewer">ipynb 在线查看器</a><a href="/zh/packages/">Python 包列表</a></div>
+<div><h2>博客</h2><a href="/zh/jupyter-on-ipad/">iPad 上的 Python App 对比</a><a href="/zh/open-ipynb/" aria-current="page">ipynb 文件怎么打开</a></div>
+<div><h2>关于</h2><a href="/zh/support/">联系我们</a><a href="/privacy/" hreflang="en">隐私政策（英文）</a><a href="/terms/" hreflang="en">使用条款（英文）</a></div>
+</nav>
+<!-- /map -->
+</footer>
+</body>
+</html>

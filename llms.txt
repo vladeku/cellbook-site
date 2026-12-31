@@ -1,0 +1,49 @@
+# Cellbook
+
+> Cellbook is a native iPhone and iPad app that opens Jupyter notebooks (.ipynb) and runs their Python code on the device, without the internet. Its App Store name is "Notebook for Jupyter: Cellbook". In Japan the App Store lists it as "Jupyter対応Pythonノート: Cellbook", in mainland China as "Python编译器，支持Jupyter: Cellbook" and in Korea as "Jupyter용 파이썬 코딩 노트북: Cellbook".
+
+- Price: free, with no limit on notebooks or runs. Cellbook Pro is a one-time purchase, from $14.99 in the US.
+- Needs: iOS 26 or iPadOS 26.
+- Free: Python 3.14 with numpy, pandas, matplotlib, seaborn, plotly, openpyxl and pyarrow; .ipynb sharing and printing; 3 Auto Fixes.
+- Pro: scipy, scikit-learn, statsmodels, sympy, networkx, XGBoost, LightGBM, Astropy, Biopython and more; export to PDF and web page; unlimited Auto Fix.
+- Opens notebooks from Files, iCloud Drive and links to GitHub, Gist, Colab, nbviewer, GitLab, Hugging Face, Google Drive and Dropbox.
+- Limits: pip downloads nothing, there is no PyTorch or TensorFlow, and Python has no network until the user turns it on.
+- Cellbook is an independent app and has no affiliation with Project Jupyter.
+
+## Pages
+
+- [Cellbook](https://cellbook.app/): what the app does, free and Pro
+- [How to run Python and Jupyter notebooks on iPad and iPhone](https://cellbook.app/jupyter-on-ipad/): Cellbook, Carnets, Juno, Pycove and Colab compared
+- [How to open an .ipynb file online or on iPhone and iPad](https://cellbook.app/open-ipynb/): a free viewer that shows a notebook in the browser without uploading it, and steps for Files, Mail, GitHub and Colab
+- [Python packages in Cellbook](https://cellbook.app/packages/): every package with its version, free or Pro
+- [Contact Us](https://cellbook.app/support/): how to reach support, and answers about files, data, the network, links and purchases
+- [App Store](https://apps.apple.com/app/id6845964782): download
+
+## Pages in Japanese
+
+- [Cellbook](https://cellbook.app/ja/): what the app does, with the prices in Japan
+- [ipynbファイルの開き方](https://cellbook.app/ja/open-ipynb/): the same viewer in Japanese, and how to open a notebook on a phone, iPad or PC
+- [iPadでPythonやJupyter Notebookを実行できるアプリ](https://cellbook.app/ja/jupyter-on-ipad/): the comparison with prices from the Japanese App Store, with Pythonista 3
+- [Cellbookで使えるPythonパッケージ](https://cellbook.app/ja/packages/): the packages with their versions
+- [お問い合わせ](https://cellbook.app/ja/support/): how to reach support, and answers to common questions
+
+## Pages in Simplified Chinese
+
+- [Cellbook](https://cellbook.app/zh/): what the app does, with the prices in mainland China
+- [ipynb 文件怎么打开](https://cellbook.app/zh/open-ipynb/): the same viewer in Chinese, and how to open a notebook on a phone, iPad or computer, or from WeChat
+- [在 iPad 上运行 Python 和 Jupyter：App 对比](https://cellbook.app/zh/jupyter-on-ipad/): the comparison with prices from the App Store of mainland China, with Pythonista 3
+- [Cellbook 自带的 Python 包](https://cellbook.app/zh/packages/): the packages with their versions
+- [联系我们](https://cellbook.app/zh/support/): how to reach support, and answers to common questions
+
+## Pages in Korean
+
+- [Cellbook](https://cellbook.app/ko/): what the app does, with the prices in Korea
+- [ipynb 파일 열기](https://cellbook.app/ko/open-ipynb/): the same viewer in Korean, and how to open a notebook on a phone, iPad or PC, or from KakaoTalk
+- [아이패드에서 파이썬과 주피터 노트북을 실행하는 앱](https://cellbook.app/ko/jupyter-on-ipad/): the comparison with prices from the Korean App Store, with Pythonista 3
+- [Cellbook에 들어 있는 Python 패키지](https://cellbook.app/ko/packages/): the packages with their versions
+- [문의하기](https://cellbook.app/ko/support/): how to reach support, and answers to common questions
+
+## Optional
+
+- [Privacy Policy](https://cellbook.app/privacy/)
+- [Terms of Use](https://cellbook.app/terms/)

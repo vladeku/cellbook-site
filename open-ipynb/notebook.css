@@ -1,0 +1,81 @@
+/* A notebook in the viewer: its shadow tree gets this file alone. Code colours
+   are those of CodeColors.swift, JupyterLab's own. */
+:host { color-scheme: light dark; }
+.nb-page {
+  --paper: #fff; --shade: #f2f2f7; --line: #d1d1d6; --quiet: #6e6e73; --accent: #4d2fc4;
+  --keyword: #008000; --definition: #0000ff; --property: #0055aa; --string: #ba2121; --format: #770088;
+  --comment: #357070; --number: #008800; --operator: #7800c2; --decorator: #aa22ff; --bracket: #7a7a5c;
+  padding: 24px 28px; font-size: 16px; line-height: 1.5; overflow-wrap: break-word;
+}
+@media (prefers-color-scheme: dark) {
+  .nb-page {
+    --paper: #000; --shade: #1c1c1e; --line: #424245; --quiet: #a1a1a6; --accent: #ab98ff;
+    --keyword: #4caf50; --definition: #4aa3f0; --property: #42a5f5; --string: #ff7070; --format: #ba68c8;
+    --comment: #5a9e9e; --number: #66bb6a; --operator: #d48fff; --decorator: #c77dff; --bracket: #999977;
+  }
+}
+@media (max-width: 720px) { .nb-page { padding: 16px 20px; } }
+* { box-sizing: border-box; }
+.nb-cell { display: flow-root; margin: 0 0 20px; }
+.nb-cell:last-child { margin-bottom: 0; }
+pre { margin: 0; font: 13px/1.5 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; tab-size: 4; outline: none; }
+code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .9em; }
+pre code { font-size: inherit; }
+.nb-prompt { margin: 0 0 4px; color: var(--quiet); font: 12px ui-monospace, Menlo, Consolas, monospace; }
+.nb-code { padding: 10px 14px; background: var(--shade); border-radius: 12px; }
+.nb-keyword { color: var(--keyword); font-weight: 700; }
+.nb-operator { color: var(--operator); font-weight: 700; }
+.nb-comment { color: var(--comment); font-style: italic; }
+.nb-definition { color: var(--definition); }
+.nb-property { color: var(--property); }
+.nb-string { color: var(--string); }
+.nb-format { color: var(--format); }
+.nb-number { color: var(--number); }
+.nb-decorator { color: var(--decorator); }
+.nb-bracket { color: var(--bracket); }
+
+.nb-outputs { margin: 10px 0 0 14px; }
+.nb-outputs > * + * { margin-top: 10px; }
+.nb-html { display: flow-root; }
+.nb-stderr { padding: 8px 12px; background: rgba(255, 149, 0, .14); border-radius: 10px; }
+.nb-error { padding: 10px 12px; background: rgba(255, 59, 48, .1); border-radius: 12px; }
+.nb-error-title { font-weight: 700; }
+.nb-error > * + * { margin-top: 8px; font-size: 12px; }
+.nb-more { min-height: 44px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+.nb-more:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.nb-note { margin: 0; padding: 12px 14px; border: 1px dashed var(--line); border-radius: 12px; color: var(--quiet); font-size: 15px; }
+span.nb-elsewhere { color: var(--quiet); font-style: italic; }
+a > span.nb-elsewhere { color: inherit; font-style: inherit; }
+img, video { max-width: 100%; height: auto; }
+/* Plots often have a clear background and black labels. */
+.nb-figure img, .nb-html img { background: #fff; border-radius: 6px; }
+
+a { color: var(--accent); }
+h1, h2, h3, h4, h5, h6 { margin: 1.2em 0 .4em; line-height: 1.25; letter-spacing: -.01em; }
+h1 { font-size: 28px; }
+h2 { font-size: 23px; }
+h3 { font-size: 19px; }
+h4, h5, h6 { font-size: 16px; }
+.nb-text > :first-child { margin-top: 0; }
+.nb-text > :last-child { margin-bottom: 0; }
+p { margin: .6em 0; }
+ul, ol { margin: .6em 0; padding-left: 24px; }
+li:has(> input) { list-style: none; }
+li > input { margin: 0 6px 0 -20px; }
+blockquote { margin: .8em 0; padding: 0 0 0 14px; border-left: 3px solid var(--line); color: var(--quiet); }
+.nb-text pre, .nb-raw { padding: 10px 14px; background: var(--shade); border-radius: 12px; }
+:not(pre) > code { padding: 1px 5px; background: var(--shade); border-radius: 5px; }
+hr { margin: 20px 0; border: 0; border-top: 1px solid var(--line); }
+.nb-formula { display: block; padding: 4px 0; overflow: auto hidden; }
+math { font-size: 1.1em; }
+mtd > * { text-align: start; }
+.nb-table { margin: .6em 0; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table { border: 0; border-collapse: collapse; font-size: 14px; line-height: 1.35; }
+.nb-table th, .nb-table td { padding: 5px 10px; border: 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.nb-html table { font-variant-numeric: tabular-nums; text-align: right; }
+.nb-html th, .nb-html td { white-space: nowrap; }
+/* The diagrams of scikit-learn take these from a class that their script sets, and no script runs here. */
+.sk-global {
+  --sklearn-color-text-on-default-background: CanvasText; --sklearn-color-background: var(--paper);
+  --sklearn-color-border-box: CanvasText; --sklearn-color-icon: #7d7d7d;
+}

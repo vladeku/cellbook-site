@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · Cellbook</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/media/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+<div>
+<header><a href="/"><img src="/media/icon.svg" width="32" height="32" alt="">Cellbook</a></header>
+<h1>Page not found</h1>
+<p class="lead">Check the address, or start from one of these pages.</p>
+<ul class="more">
+<li><a href="/">Cellbook</a>
+<li><a href="/jupyter-on-ipad/">How to run Python and Jupyter notebooks on iPad and iPhone</a>
+<li><a href="/open-ipynb/">How to open an .ipynb file online or on iPhone and iPad</a>
+<li><a href="/packages/">Python packages in Cellbook</a>
+<li><a href="/support/">Contact Us</a>
+</ul>
+</div>
+<div lang="ja" hidden>
+<header><a href="/ja/"><img src="/media/icon.svg" width="32" height="32" alt="">Cellbook</a></header>
+<h1>ページが<wbr>見つかりません</h1>
+<p class="lead">URLを確認するか、下のリンクからお探しください。</p>
+<ul class="more">
+<li><a href="/ja/">Cellbookのトップページ</a>
+<li><a href="/ja/jupyter-on-ipad/">iPadでPythonやJupyter Notebookを実行できるアプリの比較</a>
+<li><a href="/ja/open-ipynb/">ipynbファイルの開き方</a>
+<li><a href="/ja/packages/">Cellbookで使えるPythonパッケージ</a>
+<li><a href="/ja/support/">お問い合わせ</a>
+</ul>
+</div>
+<div lang="zh-Hans" hidden>
+<header><a href="/zh/"><img src="/media/icon.svg" width="32" height="32" alt="">Cellbook</a></header>
+<h1>找不到<wbr>这个页面</h1>
+<p class="lead">请检查网址，或者打开下面的页面。</p>
+<ul class="more">
+<li><a href="/zh/">Cellbook 首页</a>
+<li><a href="/zh/jupyter-on-ipad/">在 iPad 上运行 Python 和 Jupyter：App 对比</a>
+<li><a href="/zh/open-ipynb/">ipynb 文件怎么打开</a>
+<li><a href="/zh/packages/">Cellbook 自带的 Python 包</a>
+<li><a href="/zh/support/">联系我们</a>
+</ul>
+</div>
+<div lang="ko" hidden>
+<header><a href="/ko/"><img src="/media/icon.svg" width="32" height="32" alt="">Cellbook</a></header>
+<h1>페이지를 찾을 수 없습니다</h1>
+<p class="lead">주소를 다시 확인하거나 아래 페이지로 이동하세요.</p>
+<ul class="more">
+<li><a href="/ko/">Cellbook 홈</a>
+<li><a href="/ko/jupyter-on-ipad/">아이패드에서 파이썬과 주피터 노트북을 실행하는 앱</a>
+<li><a href="/ko/open-ipynb/">ipynb 파일 열기</a>
+<li><a href="/ko/packages/">Cellbook에 들어 있는 Python 패키지</a>
+<li><a href="/ko/support/">문의하기</a>
+</ul>
+</div>
+<script>
+// GitHub Pages has one such page for the site: under /ja/ it speaks Japanese,
+// under /zh/ Chinese, under /ko/ Korean.
+const [code, title] = {
+  ja: ["ja", "ページが見つかりません｜Cellbook"],
+  zh: ["zh-Hans", "找不到这个页面 · Cellbook"],
+  ko: ["ko", "페이지를 찾을 수 없습니다 · Cellbook"],
+}[location.pathname.split("/")[1]] ?? [];
+if (code) {
+  document.documentElement.lang = code;
+  document.title = title;
+  for (const part of document.querySelectorAll("main > div")) part.hidden = part.lang !== code;
+}
+</script>
+</main>
+</body>
+</html>

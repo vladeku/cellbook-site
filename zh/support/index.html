@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>联系我们 · Cellbook</title>
+<meta name="description" content="怎样联系 Cellbook，以及常见问题的解答：笔记本保存在哪里、怎样读取数据文件、怎样读取网上的数据、怎样通过链接打开笔记本、怎样恢复 Pro 购买。">
+<link rel="canonical" href="https://cellbook.app/zh/support/">
+<!-- twins -->
+<link rel="alternate" hreflang="en" href="https://cellbook.app/support/">
+<link rel="alternate" hreflang="ja" href="https://cellbook.app/ja/support/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cellbook.app/zh/support/">
+<link rel="alternate" hreflang="ko" href="https://cellbook.app/ko/support/">
+<link rel="alternate" hreflang="x-default" href="https://cellbook.app/support/">
+<!-- /twins -->
+<link rel="icon" href="/media/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/media/apple-touch-icon.png">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="Cellbook">
+<meta property="og:url" content="https://cellbook.app/zh/support/">
+<meta property="og:title" content="联系我们 · Cellbook">
+<meta property="og:description" content="怎样联系 Cellbook，以及常见问题的解答：笔记本保存在哪里、怎样读取数据文件、怎样读取网上的数据、怎样通过链接打开笔记本、怎样恢复 Pro 购买。">
+<meta property="og:image" content="https://cellbook.app/media/zh/og.jpg">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+<header><a href="/zh/"><img src="/media/icon.svg" width="32" height="32" alt="">Cellbook</a><!-- languages --><button class="language" type="button" popovertarget="languages"><img class="flag" src="/media/flags/cn.svg" width="21" height="14" alt="">简体中文</button><nav class="languages" id="languages" popover aria-label="语言"><a href="/support/" hreflang="en" lang="en"><span><img class="flag" src="/media/flags/us.svg" width="21" height="14" alt="">English</span></a><a href="/ja/support/" hreflang="ja" lang="ja"><span><img class="flag" src="/media/flags/jp.svg" width="21" height="14" alt="">日本語</span></a><a href="/zh/support/" hreflang="zh-Hans" lang="zh-Hans" aria-current="page"><span><img class="flag" src="/media/flags/cn.svg" width="21" height="14" alt="">简体中文</span></a><a href="/ko/support/" hreflang="ko" lang="ko"><span><img class="flag" src="/media/flags/kr.svg" width="21" height="14" alt="">한국어</span></a></nav><!-- /languages --></header>
+
+<h1>联系我们</h1>
+<p class="lead">在 Cellbook 的“设置”中轻点“联系支持”，会打开一封新邮件，其中已填好设备型号和 iOS 版本，并附上诊断日志。你也可以直接发邮件到 <a href="mailto:support@cellbook.app">support@cellbook.app</a>。请告诉我们遇到了什么问题，当时做了什么操作。方便的话，请附上相关的 ipynb 文件。</p>
+
+<h2>常见问题</h2>
+<div class="questions">
+<details>
+<summary><h3>我的笔记本<wbr>保存在哪里？</h3></summary>
+<div class="answer">
+<p>如果没有另选位置，笔记本就在“文件”App 的“Cellbook”文件夹里。如果开启了 iCloud 云盘，这个文件夹在“iCloud 云盘”里；如果没有开启，就在“我的 iPhone”里（iPad 上是“我的 iPad”）。</p>
+<p>删除 App 时，“我的 iPhone”里的“Cellbook”文件夹会一起删除，所以请先把笔记本移到别处。iCloud 云盘里的文件夹会保留。</p>
+</div>
+</details>
+<details>
+<summary><h3>笔记本怎么<wbr>读取数据文件？</h3></summary>
+<div class="answer">
+<p>把文件放进笔记本所在的文件夹，按文件名读取，例如 <code>pd.read_csv("data.csv")</code>。你可以在“文件”App 里把文件拷贝过去，也可以在打开的笔记本中添加：在 iPhone 上，从“•••”菜单打开“笔记本文件”；在 iPad 上，轻点文件夹按钮。然后轻点“+”。</p>
+<p>如果笔记本不在“Cellbook”文件夹里，iOS 只允许 App 读取笔记本这一个文件。请在“笔记本文件”中轻点“打开笔记本所在的文件夹”，之后 Python 就能读取同一文件夹里的文件。</p>
+</div>
+</details>
+<details>
+<summary><h3>怎么让 Python <wbr>读取网上的数据？</h3></summary>
+<div class="answer">
+<p>在 Cellbook 的“设置”中打开“Python 联网”。需要联网的单元格运行失败时，也可以轻点它下方的“开启并运行”。之后可以使用 <code>requests</code> 和 <code>urllib</code>，也可以把 https 链接传给 <code>pd.read_csv</code>。</p>
+<p>联网后，笔记本中的代码也能向外发送数据，所以请只运行你信任的笔记本。<code>aiohttp</code> 等自行建立连接的库无法使用。</p>
+</div>
+</details>
+<details>
+<summary><h3>能用 pip <wbr>安装包吗？</h3></summary>
+<div class="answer">
+<p>不能，只能使用 App 自带的包。<code>%pip install</code> 只载入 App 里已有的包，不会下载。想查看所有包和版本，请打开 Cellbook 的“设置”>“包”。</p>
+</div>
+</details>
+<details>
+<summary><h3>怎么通过链接<wbr>打开笔记本？</h3></summary>
+<div class="answer">
+<p>轻点文件列表上方的链接按钮，粘贴网址。可以粘贴 <code>.ipynb</code> 文件的网址，也可以粘贴笔记本在 GitHub、Gist、Colab、nbviewer、GitLab、Hugging Face、Google 云端硬盘或 Dropbox 上的页面网址。在 Safari 中，可以通过共享菜单把页面发送到 Cellbook。</p>
+<p>非公开的笔记本，请先在浏览器中下载，再打开文件。</p>
+</div>
+</details>
+<details>
+<summary><h3>买了 Pro，<wbr>有些包还是用不了，怎么办？</h3></summary>
+<div class="answer">
+<p>请先重新运行单元格。</p>
+<p>换了新设备或重新安装 Cellbook 后，请在联网状态下打开 App，它会在启动时查询你的购买记录。如果 Pro 仍未解锁，请轻点单元格下方的“获取 Pro”，再轻点“恢复购买”。恢复购买不收费。请使用购买时的 Apple 账户。</p>
+</div>
+</details>
+<details>
+<summary><h3>怎么申请退款？</h3></summary>
+<div class="answer">
+<p>退款由 Apple 处理。请在 <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a> 提交申请。</p>
+</div>
+</details>
+</div>
+</main>
+</body>
+</html>

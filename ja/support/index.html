@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>お問い合わせ｜Cellbook</title>
+<meta name="description" content="Cellbookのサポートへの連絡方法と、よくある質問への回答。ノートブックの保存場所、データファイルやWeb上のデータの読み込み方、リンクからノートブックを開く方法、購入したProの復元方法を説明します。">
+<link rel="canonical" href="https://cellbook.app/ja/support/">
+<!-- twins -->
+<link rel="alternate" hreflang="en" href="https://cellbook.app/support/">
+<link rel="alternate" hreflang="ja" href="https://cellbook.app/ja/support/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cellbook.app/zh/support/">
+<link rel="alternate" hreflang="ko" href="https://cellbook.app/ko/support/">
+<link rel="alternate" hreflang="x-default" href="https://cellbook.app/support/">
+<!-- /twins -->
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="Cellbook">
+<meta property="og:url" content="https://cellbook.app/ja/support/">
+<meta property="og:title" content="お問い合わせ｜Cellbook">
+<meta property="og:description" content="Cellbookのサポートへの連絡方法と、よくある質問への回答。ノートブックの保存場所、データファイルやWeb上のデータの読み込み方、リンクからノートブックを開く方法、購入したProの復元方法を説明します。">
+<meta property="og:image" content="https://cellbook.app/media/ja/og.jpg">
+<link rel="icon" href="/media/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/media/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+<header><a href="/ja/"><img src="/media/icon.svg" width="32" height="32" alt="">Cellbook</a><!-- languages --><button class="language" type="button" popovertarget="languages"><img class="flag" src="/media/flags/jp.svg" width="21" height="14" alt="">日本語</button><nav class="languages" id="languages" popover aria-label="言語"><a href="/support/" hreflang="en" lang="en"><span><img class="flag" src="/media/flags/us.svg" width="21" height="14" alt="">English</span></a><a href="/ja/support/" hreflang="ja" lang="ja" aria-current="page"><span><img class="flag" src="/media/flags/jp.svg" width="21" height="14" alt="">日本語</span></a><a href="/zh/support/" hreflang="zh-Hans" lang="zh-Hans"><span><img class="flag" src="/media/flags/cn.svg" width="21" height="14" alt="">简体中文</span></a><a href="/ko/support/" hreflang="ko" lang="ko"><span><img class="flag" src="/media/flags/kr.svg" width="21" height="14" alt="">한국어</span></a></nav><!-- /languages --></header>
+
+<h1>お問い合わせ</h1>
+<p class="lead">Cellbookの「設定」で「サポートに問い合わせる」をタップすると、機種名とOSのバージョンが記入され、診断ログが添付されたメールの作成画面が開きます。<a href="mailto:support@cellbook.app">support@cellbook.app</a>に直接メールを送ることもできます。不具合の場合は、どのような操作をしたときに起きたかを書いて、できればノートブックも添付してください。</p>
+
+<h2>よくある質問</h2>
+<div class="questions">
+<details>
+<summary><h3>ノートブックは<wbr>どこに<wbr>保存されますか？</h3></summary>
+<div class="answer">
+<p>保存先を変えていなければ、「ファイル」アプリの「Cellbook」フォルダにあります。iCloud Driveがオンのときは「iCloud Drive」、オフのときは「このiPhone内」（iPadでは「このiPad内」）の中を見てください。</p>
+<p>「このiPhone内」にある「Cellbook」フォルダは、アプリを削除すると一緒に消えます。アプリを削除する前に、ノートブックを別の場所に移してください。iCloud Driveにあるフォルダは残ります。</p>
+</div>
+</details>
+<details>
+<summary><h3>ノートブックで<wbr>データファイルを<wbr>読み込むには？</h3></summary>
+<div class="answer">
+<p>ファイルをノートブックと同じフォルダに入れると、<code>pd.read_csv("data.csv")</code>のようにファイル名で読み込めます。「ファイル」アプリでそのフォルダにコピーするか、ノートブックの画面から追加してください。ノートブックの画面では、「•••」メニューの「ノートブックのファイル」（iPadではフォルダのボタン）を開き、「+」をタップします。</p>
+<p>「Cellbook」フォルダの外にあるノートブックを開いた場合、iOSの制限により、アプリが読み込めるのはそのファイルだけです。同じフォルダのデータも読み込むには、「ノートブックのファイル」で「ノートブックのフォルダを開く」をタップしてください。</p>
+</div>
+</details>
+<details>
+<summary><h3>Pythonで<wbr>Webから<wbr>データを<wbr>読み込むには？</h3></summary>
+<div class="answer">
+<p>「設定」で「Python のネットワーク接続」をオンにします。インターネット接続が必要なセルを実行したときに、セルの下に表示される「オンにして実行」をタップしてもかまいません。オンにすると、<code>requests</code>と<code>urllib</code>を使えます。<code>pd.read_csv</code>にhttpsのURLを指定して読み込むこともできます。</p>
+<p>オンにしている間は、ノートブックのコードがデータを外部に送信することも可能になります。信頼できるノートブックだけを実行してください。<code>aiohttp</code>など、独自に通信を行うパッケージは動作しません。</p>
+</div>
+</details>
+<details>
+<summary><h3>pipで<wbr>パッケージを<wbr>インストール<wbr>できますか？</h3></summary>
+<div class="answer">
+<p>いいえ、できません。使えるのは、アプリに入っているパッケージだけです。<code>%pip install</code>を実行すると、その中から指定したパッケージを読み込みます。ダウンロードはしません。パッケージの一覧とバージョンは、Cellbookの「設定」>「パッケージ」で確認できます。</p>
+</div>
+</details>
+<details>
+<summary><h3>リンクから<wbr>ノートブックを<wbr>開くには？</h3></summary>
+<div class="answer">
+<p>ファイル一覧の上にあるリンクボタンをタップし、URLをペーストします。<code>.ipynb</code>ファイルのURLのほか、GitHub、Gist、Colab、nbviewer、GitLab、Hugging Face、Google ドライブ、Dropboxにあるノートブックのページのリンクに対応しています。Safariで開いているノートブックのページは、共有メニューからCellbookに送れます。</p>
+<p>非公開のノートブックは、ブラウザでダウンロードしてから開いてください。</p>
+</div>
+</details>
+<details>
+<summary><h3>Proを<wbr>購入したのに、<wbr>パッケージが<wbr>使えません</h3></summary>
+<div class="answer">
+<p>まず、セルをもう一度実行してみてください。</p>
+<p>新しいデバイスで使うときや、Cellbookを再インストールしたあとは、インターネットに接続した状態でアプリを開いてください。起動時に購入情報を確認します。それでもProが有効にならないときは、セルの下に表示される「Pro を入手」をタップし、続けて「復元」をタップします。復元に料金はかかりません。Apple Accountは、購入したときと同じものを使ってください。</p>
+</div>
+</details>
+<details>
+<summary><h3>返金を<wbr>受けるには？</h3></summary>
+<div class="answer">
+<p>返金の手続きはAppleが行います。<a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>で返金をリクエストしてください。</p>
+</div>
+</details>
+</div>
+</main>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<!-- No requests and no scripts but the site's own: a notebook can't send itself anywhere or run code here. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ipynbファイルの開き方｜スマホ・iPad・PCのブラウザで表示｜Cellbook</title>
+<meta name="description" content="ipynbファイルをこのページで開けます。スマホ、iPad、PCのブラウザで、文章、コード、表、グラフを表示します。ファイルはアップロードされません。iPhoneやiPadで実行する方法も説明します。">
+<link rel="canonical" href="https://cellbook.app/ja/open-ipynb/">
+<!-- twins -->
+<link rel="alternate" hreflang="en" href="https://cellbook.app/open-ipynb/">
+<link rel="alternate" hreflang="ja" href="https://cellbook.app/ja/open-ipynb/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cellbook.app/zh/open-ipynb/">
+<link rel="alternate" hreflang="ko" href="https://cellbook.app/ko/open-ipynb/">
+<link rel="alternate" hreflang="x-default" href="https://cellbook.app/open-ipynb/">
+<!-- /twins -->
+<meta name="apple-itunes-app" content="app-id=6845964782">
+<link rel="icon" href="/media/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/media/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="Cellbook">
+<meta property="og:url" content="https://cellbook.app/ja/open-ipynb/">
+<meta property="og:title" content="ipynbファイルの開き方｜スマホ・iPad・PCのブラウザで表示">
+<meta property="og:description" content="ipynbファイルをこのページで開けます。スマホ、iPad、PCのブラウザで、文章、コード、表、グラフを表示します。ファイルはアップロードされません。iPhoneやiPadで実行する方法も説明します。">
+<meta property="og:image" content="https://cellbook.app/media/ja/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/open-ipynb/viewer.css">
+<script src="/open-ipynb/marked.min.js" defer></script>
+<script src="/open-ipynb/viewer.js" type="module"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "ipynbファイルの開き方",
+  "description": "ipynbファイルをこのページで開けます。スマホ、iPad、PCのブラウザで、文章、コード、表、グラフを表示します。ファイルはアップロードされません。iPhoneやiPadで実行する方法も説明します。",
+  "url": "https://cellbook.app/ja/open-ipynb/",
+  "mainEntityOfPage": "https://cellbook.app/ja/open-ipynb/",
+  "image": "https://cellbook.app/media/ja/og.jpg",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://cellbook.app/#organization",
+    "name": "Cellbook",
+    "url": "https://cellbook.app/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://cellbook.app/#organization",
+    "name": "Cellbook",
+    "url": "https://cellbook.app/"
+  },
+  "about": {
+    "@id": "https://cellbook.app/#app"
+  }
+}
+</script>
+</head>
+<body>
+<main>
+<header><a href="/ja/"><img src="/media/icon.svg" width="32" height="32" alt="">Cellbook</a><!-- languages --><button class="language" type="button" popovertarget="languages"><img class="flag" src="/media/flags/jp.svg" width="21" height="14" alt="">日本語</button><nav class="languages" id="languages" popover aria-label="言語"><a href="/open-ipynb/" hreflang="en" lang="en"><span><img class="flag" src="/media/flags/us.svg" width="21" height="14" alt="">English</span></a><a href="/ja/open-ipynb/" hreflang="ja" lang="ja" aria-current="page"><span><img class="flag" src="/media/flags/jp.svg" width="21" height="14" alt="">日本語</span></a><a href="/zh/open-ipynb/" hreflang="zh-Hans" lang="zh-Hans"><span><img class="flag" src="/media/flags/cn.svg" width="21" height="14" alt="">简体中文</span></a><a href="/ko/open-ipynb/" hreflang="ko" lang="ko"><span><img class="flag" src="/media/flags/kr.svg" width="21" height="14" alt="">한국어</span></a></nav><!-- /languages --></header>
+
+<article>
+<h1>ipynbファイルの<wbr>開き方</h1>
+<p class="updated"><time datetime="2026-12-30">2026年12月30日</time>更新</p>
+<p class="lead">ipynbは、Jupyter Notebookなどで作ったノートブックの拡張子です。下のボタンでファイルを選ぶと、文章、コード、表、グラフをこのページで見られます。iPhoneやiPadでPythonのコードを実行するには、無料アプリのCellbookで開きます。Cellbookはインターネットに接続しなくても動きます。</p>
+
+<section class="viewer" id="viewer" aria-labelledby="viewer-title" hidden>
+<h2 id="viewer-title">このページで開く</h2>
+<input class="viewer-input" id="viewer-file" type="file" accept=".ipynb,.json,.txt,application/octet-stream" aria-label="ipynbファイルを選択">
+<div class="pick-box">
+<label class="button" for="viewer-file">ipynbファイルを選択</label>
+<p><span class="drop-hint">このページにドラッグ＆ドロップしても開けます。</span>ファイルはお使いのブラウザの中で開き、サーバーにはアップロードされません。</p>
+</div>
+<p class="viewer-message" id="viewer-message" role="alert"></p>
+<div class="viewer-open">
+<div class="viewer-bar"><strong id="viewer-name" tabindex="-1"></strong><label class="button" for="viewer-file">別のファイルを開く</label><button class="button" id="viewer-close" type="button">閉じる</button></div>
+<div class="sheet" id="viewer-sheet"></div>
+<p class="viewer-end">このノートブックをiPhoneやiPadで実行するには、ファイルを<a href="https://apps.apple.com/jp/app/id6845964782">Cellbook</a>で開いてください。アプリは無料で、オフラインでも使えます。</p>
+</div>
+</section>
+<noscript><p>このページでファイルを開くには、ブラウザのJavaScriptを有効にしてください。</p></noscript>
+
+
+<h2>iPhone・iPadの「ファイル」アプリやiCloud Driveから開く</h2>
+<ol>
+<li>App Storeから<a href="https://apps.apple.com/jp/app/id6845964782">Cellbook</a>をインストールして開きます。「ファイル」アプリと同じような画面に、ファイルの一覧が表示されます。
+<li>ノートブックのあるフォルダに移動し、ipynbファイルをタップします。
+<li>セルの横の三角ボタンをタップすると、そのセルが実行されます。すべてのセルを順に実行するには「すべて実行」を選びます。
+</ol>
+<p>Cellbookでは、ファイルを元の場所に置いたまま開けます。変更内容も元のファイルに保存されます。</p>
+
+<h2>メールやメッセージの添付ファイルを開く</h2>
+<ol>
+<li>添付ファイルをタップし、共有ボタンから「“ファイル”に保存」を選びます。
+<li>iCloud DriveかiPhone本体（「このiPhone内」）にある「Cellbook」フォルダに保存します。iPadでは「このiPad内」と表示されます。
+<li>Cellbookを開き、保存したファイルをタップします。
+</ol>
+
+<h2>GitHubやGoogle Colabのリンクから開く</h2>
+<ol>
+<li>ノートブックのページのURLをコピーします。GitHub、Gist、Colab、nbviewer、GitLab、Hugging Face、Google ドライブ、Dropboxのリンクに対応しています。
+<li>Cellbookのファイル一覧の上にあるリンクボタンをタップし、URLをペーストします。
+</ol>
+<p>Safariで開いているページは、共有メニューからCellbookに送れます。非公開のノートブックは、ブラウザでダウンロードしてから開いてください。</p>
+
+<h2>PCで開いて実行する</h2>
+<p>ブラウザで実行するには、Google Colabにipynbファイルをアップロードします。Googleアカウントが必要です。PC上で実行するには、JupyterLabかVS Codeで開きます。VS Codeでは、Python本体とJupyter拡張機能もインストールしてください。</p>
+
+<h2>ノートブックでCSVを読み込むには？</h2>
+<p>CSVをノートブックと同じフォルダに入れると、<code>pd.read_csv("data.csv")</code>のようにファイル名で読み込めます。「ファイル」アプリでCSVをそのフォルダにコピーするか、Cellbookの「ノートブックのファイル」で追加してください。</p>
+<p>ノートブックが「Cellbook」フォルダの外にあるときは、「ノートブックのファイル」で「ノートブックのフォルダを開く」をタップしてください。Pythonが同じフォルダのファイルを読み込めるようになります。</p>
+
+<h2>実行しなくても中身を見られますか？</h2>
+<p>はい。ipynbファイルには、実行して保存したときの結果も入っています。そのため、このページでもCellbookでも、開くとすぐにグラフや表が表示されます。このページでは、コードの実行もWeb上のデータの読み込みも行いません。インタラクティブなグラフの代わりに説明文を、Web上の画像の代わりにリンクを表示します。Cellbookをインストールすると、「ファイル」アプリでもノートブックをプレビューできます。</p>
+
+<h2>ipynbファイルの中身は？</h2>
+<p>JSON形式のテキストファイルです。Markdownの文章、コード、実行結果がセルごとに入っています。<a href="https://nbformat.readthedocs.io/">ファイル形式の仕様</a>は公開されていて、Jupyter、VS Code、Colab、Cellbookで同じファイルを開けます。Windowsのメモ帳などで開くと、JSONがそのまま表示されます。</p>
+
+<h2>PDFに変換できますか？</h2>
+<p>Cellbook Proでは、ノートブックをPDFやWebページに書き出せます。無料版でも、ノートブックを印刷したり、ipynbファイルを共有したりできます。</p>
+</article>
+
+<div class="get">
+<p>Cellbookは無料です。iOS 26以降またはiPadOS 26以降が必要です。</p>
+<a class="store" href="https://apps.apple.com/jp/app/id6845964782"><img src="/media/ja/app-store.svg" width="163" height="60" alt="App Storeからダウンロード"></a>
+</div>
+</main>
+
+<footer>
+<!-- map -->
+<nav class="map" aria-label="サイトマップ">
+<div><h2>ツール</h2><a href="/ja/open-ipynb/#viewer">ipynbビューア</a><a href="/ja/packages/">Pythonパッケージ一覧</a></div>
+<div><h2>ブログ</h2><a href="/ja/jupyter-on-ipad/">iPadのPythonアプリ比較</a><a href="/ja/open-ipynb/" aria-current="page">ipynbファイルの開き方</a></div>
+<div><h2>サポート・規約</h2><a href="/ja/support/">お問い合わせ</a><a href="/privacy/" hreflang="en">プライバシーポリシー（英語）</a><a href="/terms/" hreflang="en">利用規約（英語）</a></div>
+</nav>
+<!-- /map -->
+</footer>
+</body>
+</html>

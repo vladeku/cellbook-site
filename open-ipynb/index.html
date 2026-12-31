@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- No requests and no scripts but the site's own: a notebook can't send itself anywhere or run code here. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open an .ipynb File Online or on iPhone and iPad · Cellbook</title>
+<meta name="description" content="Open an .ipynb file in your browser: the viewer shows its text, code, tables and plots, and the file stays on your device. How to run it on iPhone and iPad.">
+<link rel="canonical" href="https://cellbook.app/open-ipynb/">
+<!-- twins -->
+<link rel="alternate" hreflang="en" href="https://cellbook.app/open-ipynb/">
+<link rel="alternate" hreflang="ja" href="https://cellbook.app/ja/open-ipynb/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cellbook.app/zh/open-ipynb/">
+<link rel="alternate" hreflang="ko" href="https://cellbook.app/ko/open-ipynb/">
+<link rel="alternate" hreflang="x-default" href="https://cellbook.app/open-ipynb/">
+<!-- /twins -->
+<meta name="apple-itunes-app" content="app-id=6845964782">
+<link rel="icon" href="/media/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/media/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cellbook">
+<meta property="og:url" content="https://cellbook.app/open-ipynb/">
+<meta property="og:title" content="How to open an .ipynb file online or on iPhone and iPad">
+<meta property="og:description" content="Open an .ipynb file in your browser: the viewer shows its text, code, tables and plots, and the file stays on your device. How to run it on iPhone and iPad.">
+<meta property="og:image" content="https://cellbook.app/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/open-ipynb/viewer.css">
+<script src="/open-ipynb/marked.min.js" defer></script>
+<script src="/open-ipynb/viewer.js" type="module"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to open an .ipynb file online or on iPhone and iPad",
+  "description": "Open an .ipynb file in your browser: the viewer shows its text, code, tables and plots, and the file stays on your device. How to run it on iPhone and iPad.",
+  "url": "https://cellbook.app/open-ipynb/",
+  "mainEntityOfPage": "https://cellbook.app/open-ipynb/",
+  "image": "https://cellbook.app/media/og.jpg",
+  "datePublished": "2026-12-27",
+  "dateModified": "2026-12-28",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://cellbook.app/#organization",
+    "name": "Cellbook",
+    "url": "https://cellbook.app/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://cellbook.app/#organization",
+    "name": "Cellbook",
+    "url": "https://cellbook.app/"
+  },
+  "about": {
+    "@id": "https://cellbook.app/#app"
+  }
+}
+</script>
+</head>
+<body>
+<main>
+<header><a href="/"><img src="/media/icon.svg" width="32" height="32" alt="">Cellbook</a><!-- languages --><button class="language" type="button" popovertarget="languages"><img class="flag" src="/media/flags/us.svg" width="21" height="14" alt="">English</button><nav class="languages" id="languages" popover aria-label="Language"><a href="/open-ipynb/" hreflang="en" lang="en" aria-current="page"><span><img class="flag" src="/media/flags/us.svg" width="21" height="14" alt="">English</span></a><a href="/ja/open-ipynb/" hreflang="ja" lang="ja"><span><img class="flag" src="/media/flags/jp.svg" width="21" height="14" alt="">日本語</span></a><a href="/zh/open-ipynb/" hreflang="zh-Hans" lang="zh-Hans"><span><img class="flag" src="/media/flags/cn.svg" width="21" height="14" alt="">简体中文</span></a><a href="/ko/open-ipynb/" hreflang="ko" lang="ko"><span><img class="flag" src="/media/flags/kr.svg" width="21" height="14" alt="">한국어</span></a></nav><!-- /languages --></header>
+
+<article>
+<h1>How to open an .ipynb file</h1>
+<p class="updated">Updated <time datetime="2026-12-28">December 28, 2026</time></p>
+<p class="lead">An .ipynb file is a Jupyter notebook. Choose it below to read its text, code, tables and plots in your browser. To run the Python code on an iPhone or iPad, open the file in Cellbook, offline and for free.</p>
+
+<section class="viewer" id="viewer" aria-labelledby="viewer-title" hidden>
+<h2 id="viewer-title">View a notebook here</h2>
+<input class="viewer-input" id="viewer-file" type="file" accept=".ipynb,.json,.txt,application/octet-stream" aria-label="Choose an .ipynb file">
+<div class="pick-box">
+<label class="button" for="viewer-file">Choose an .ipynb file</label>
+<p><span class="drop-hint">Or drop it on this page. </span>The file stays on your device: your browser opens it, and the page uploads nothing.</p>
+</div>
+<p class="viewer-message" id="viewer-message" role="alert"></p>
+<div class="viewer-open">
+<div class="viewer-bar"><strong id="viewer-name" tabindex="-1"></strong><label class="button" for="viewer-file">Open another</label><button class="button" id="viewer-close" type="button">Close</button></div>
+<div class="sheet" id="viewer-sheet"></div>
+<p class="viewer-end">To run this notebook on an iPhone or iPad, open the file in <a href="https://apps.apple.com/app/id6845964782">Cellbook</a>. The app is free and works offline.</p>
+</div>
+</section>
+<noscript><p>The viewer on this page needs JavaScript.</p></noscript>
+
+
+<h2>Open a notebook from Files or iCloud Drive on iPhone and iPad</h2>
+<ol>
+<li>Install <a href="https://apps.apple.com/app/id6845964782">Cellbook</a> and open it. It starts with the same file browser as the Files app.
+<li>Go to the folder with your notebook and tap the .ipynb file.
+<li>Tap the triangle next to a cell to run it, or choose Run All.
+</ol>
+<p>Cellbook opens the file where it is and saves your changes to it.</p>
+
+<h2>Open a notebook from Mail or Messages</h2>
+<ol>
+<li>Tap the attachment, tap Share and choose Save to Files.
+<li>Save it to the Cellbook folder in iCloud Drive or on your iPhone.
+<li>Open Cellbook and tap the file.
+</ol>
+
+<h2>Open a notebook from GitHub, Colab or another link</h2>
+<ol>
+<li>Copy the address of the notebook’s page. It can be on GitHub, Gist, Colab, nbviewer, GitLab, Hugging Face, Google Drive or Dropbox.
+<li>In Cellbook, tap the link button above your files and paste the address.
+</ol>
+<p>In Safari, you can share the page to Cellbook instead. If the notebook is private, download it in the browser and open the file.</p>
+
+<h2>What if the notebook reads a CSV file?</h2>
+<p>Put the data file in the same folder and read it by name: <code>pd.read_csv("data.csv")</code>. You can add files in the Files app or in the notebook, under Notebook Files. If the notebook is outside the Cellbook folder, follow <a href="/support/">this answer in Support</a>.</p>
+
+<h2>Can you look at a notebook without running it?</h2>
+<p>Yes. The file keeps the outputs of its last run, so the viewer on this page and Cellbook show the plots and tables as soon as you open it. The viewer runs no code and loads nothing from the web: you see a note in place of an interactive chart and a link in place of an online picture. With Cellbook installed, the Files app shows a preview of the notebook too.</p>
+
+<h2>What is inside an .ipynb file?</h2>
+<p>It is a text file in the JSON format, with a list of cells: Markdown text, code, and what the code printed or drew. The <a href="https://nbformat.readthedocs.io/">notebook format</a> is open, so Jupyter, VS Code, Colab and Cellbook read the same file. A text editor shows you the raw JSON.</p>
+
+<h2>Can you turn it into a PDF?</h2>
+<p>Cellbook Pro exports a notebook as a PDF or a web page. In the free app you can print a notebook or share the .ipynb file.</p>
+</article>
+
+<div class="get">
+<p>Cellbook is free and needs iOS 26 or iPadOS 26.</p>
+<a class="store" href="https://apps.apple.com/app/id6845964782"><img src="/media/app-store.svg" width="180" height="60" alt="Download on the App Store"></a>
+</div>
+</main>
+
+<footer>
+<!-- map -->
+<nav class="map" aria-label="Site map">
+<div><h2>Tools</h2><a href="/open-ipynb/#viewer">Notebook Viewer</a><a href="/packages/">Python Packages</a></div>
+<div><h2>Blog</h2><a href="/jupyter-on-ipad/">Python and Jupyter on iPad and iPhone</a><a href="/open-ipynb/" aria-current="page">How to Open an .ipynb File</a></div>
+<div><h2>About</h2><a href="/support/">Contact Us</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a></div>
+</nav>
+<!-- /map -->
+</footer>
+</body>
+</html>

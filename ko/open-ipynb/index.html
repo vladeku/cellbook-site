@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<!-- No requests and no scripts but the site's own: a notebook can't send itself anywhere or run code here. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ipynb 파일 열기: 스마트폰, 아이패드, PC에서 바로 보기 · Cellbook</title>
+<meta name="description" content="ipynb 파일을 이 페이지에서 바로 열어 글, 코드, 표, 그래프를 볼 수 있습니다. 파일은 업로드되지 않습니다. 아이폰과 아이패드에서 실행하는 방법도 설명합니다.">
+<link rel="canonical" href="https://cellbook.app/ko/open-ipynb/">
+<!-- twins -->
+<link rel="alternate" hreflang="en" href="https://cellbook.app/open-ipynb/">
+<link rel="alternate" hreflang="ja" href="https://cellbook.app/ja/open-ipynb/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cellbook.app/zh/open-ipynb/">
+<link rel="alternate" hreflang="ko" href="https://cellbook.app/ko/open-ipynb/">
+<link rel="alternate" hreflang="x-default" href="https://cellbook.app/open-ipynb/">
+<!-- /twins -->
+<meta name="apple-itunes-app" content="app-id=6845964782">
+<link rel="icon" href="/media/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/media/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="Cellbook">
+<meta property="og:url" content="https://cellbook.app/ko/open-ipynb/">
+<meta property="og:title" content="ipynb 파일 열기">
+<meta property="og:description" content="ipynb 파일을 이 페이지에서 바로 열어 글, 코드, 표, 그래프를 볼 수 있습니다. 파일은 업로드되지 않습니다. 아이폰과 아이패드에서 실행하는 방법도 설명합니다.">
+<meta property="og:image" content="https://cellbook.app/media/ko/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/open-ipynb/viewer.css">
+<script src="/open-ipynb/marked.min.js" defer></script>
+<script src="/open-ipynb/viewer.js" type="module"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "ipynb 파일 열기",
+  "description": "ipynb 파일을 이 페이지에서 바로 열어 글, 코드, 표, 그래프를 볼 수 있습니다. 파일은 업로드되지 않습니다. 아이폰과 아이패드에서 실행하는 방법도 설명합니다.",
+  "url": "https://cellbook.app/ko/open-ipynb/",
+  "mainEntityOfPage": "https://cellbook.app/ko/open-ipynb/",
+  "image": "https://cellbook.app/media/ko/og.jpg",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "inLanguage": "ko",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://cellbook.app/#organization",
+    "name": "Cellbook",
+    "url": "https://cellbook.app/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://cellbook.app/#organization",
+    "name": "Cellbook",
+    "url": "https://cellbook.app/"
+  },
+  "about": {
+    "@id": "https://cellbook.app/#app"
+  }
+}
+</script>
+</head>
+<body>
+<main>
+<header><a href="/ko/"><img src="/media/icon.svg" width="32" height="32" alt="">Cellbook</a><!-- languages --><button class="language" type="button" popovertarget="languages"><img class="flag" src="/media/flags/kr.svg" width="21" height="14" alt="">한국어</button><nav class="languages" id="languages" popover aria-label="언어"><a href="/open-ipynb/" hreflang="en" lang="en"><span><img class="flag" src="/media/flags/us.svg" width="21" height="14" alt="">English</span></a><a href="/ja/open-ipynb/" hreflang="ja" lang="ja"><span><img class="flag" src="/media/flags/jp.svg" width="21" height="14" alt="">日本語</span></a><a href="/zh/open-ipynb/" hreflang="zh-Hans" lang="zh-Hans"><span><img class="flag" src="/media/flags/cn.svg" width="21" height="14" alt="">简体中文</span></a><a href="/ko/open-ipynb/" hreflang="ko" lang="ko" aria-current="page"><span><img class="flag" src="/media/flags/kr.svg" width="21" height="14" alt="">한국어</span></a></nav><!-- /languages --></header>
+
+<article>
+<h1>ipynb 파일 열기</h1>
+<p class="updated"><time datetime="2026-12-30">2026년 12월 30일</time> 업데이트</p>
+<p class="lead">ipynb는 Jupyter Notebook(주피터 노트북) 파일의 확장자입니다. 아래 버튼으로 파일을 선택하면 글, 코드, 표, 그래프를 이 페이지에서 볼 수 있습니다. iPhone이나 iPad에서 Python 코드를 실행하려면 무료 앱 Cellbook에서 파일을 여세요. 인터넷에 연결하지 않아도 실행됩니다.</p>
+
+<section class="viewer" id="viewer" aria-labelledby="viewer-title" hidden>
+<h2 id="viewer-title">이 페이지에서 노트북 보기</h2>
+<input class="viewer-input" id="viewer-file" type="file" accept=".ipynb,.json,.txt,application/octet-stream" aria-label="ipynb 파일 선택">
+<div class="pick-box">
+<label class="button" for="viewer-file">ipynb 파일 선택</label>
+<p><span class="drop-hint">파일을 이 페이지로 끌어다 놓아도 됩니다. </span>파일은 사용 중인 브라우저에서만 열리고 서버에 업로드되지 않습니다.</p>
+</div>
+<p class="viewer-message" id="viewer-message" role="alert"></p>
+<div class="viewer-open">
+<div class="viewer-bar"><strong id="viewer-name" tabindex="-1"></strong><label class="button" for="viewer-file">다른 파일 열기</label><button class="button" id="viewer-close" type="button">닫기</button></div>
+<div class="sheet" id="viewer-sheet"></div>
+<p class="viewer-end">이 노트북을 iPhone이나 iPad에서 실행하려면 <a href="https://apps.apple.com/kr/app/id6845964782">Cellbook</a>에서 파일을 여세요. 앱은 무료이고 오프라인에서도 작동합니다.</p>
+</div>
+</section>
+<noscript><p>이 페이지에서 파일을 열려면 브라우저에서 JavaScript를 켜세요.</p></noscript>
+
+
+<h2>iPhone·iPad의 파일 앱이나 iCloud Drive에서 열기</h2>
+<ol>
+<li>App Store에서 <a href="https://apps.apple.com/kr/app/id6845964782">Cellbook</a>을 설치하고 엽니다. 파일 앱과 비슷한 파일 목록이 나타납니다.
+<li>노트북이 있는 폴더로 이동해 ipynb 파일을 탭합니다.
+<li>셀 옆의 삼각형 버튼을 탭하면 그 셀이 실행됩니다. 모든 셀을 차례로 실행하려면 화면 위쪽의 ‘모두 실행’ 버튼을 탭합니다.
+</ol>
+<p>Cellbook은 이 파일을 옮기거나 복사하지 않고 원래 위치에서 그대로 엽니다. 변경한 내용도 그 파일에 저장됩니다.</p>
+
+<h2>메일, 메시지, 카카오톡으로 받은 ipynb 파일 열기</h2>
+<ol>
+<li>메일 앱이나 메시지 앱에서는 첨부 파일을 탭한 다음 공유 버튼을 탭합니다. 카카오톡에서는 채팅방의 파일 옆에 있는 공유 버튼을 탭하고 ‘외부 공유’를 선택합니다.
+<li>‘파일에 저장’을 선택하고 iCloud Drive나 ‘나의 iPhone’(iPad에서는 ‘나의 iPad’)에 있는 ‘Cellbook’ 폴더에 저장합니다. 이 폴더가 보이지 않으면 Cellbook을 설치하고 한 번 여세요.
+<li>Cellbook을 열고 저장한 파일을 탭합니다.
+</ol>
+
+<h2>GitHub나 Google Colab 링크로 열기</h2>
+<ol>
+<li>노트북 페이지의 주소를 복사합니다. GitHub, Gist, Colab, nbviewer, GitLab, Hugging Face, Google Drive, Dropbox 링크를 열 수 있습니다.
+<li>Cellbook의 파일 목록 위에 있는 링크 버튼을 탭하고 주소를 붙여넣습니다.
+</ol>
+<p>Safari에서 보고 있는 페이지는 공유 메뉴에서 Cellbook으로 보낼 수 있습니다. 비공개 노트북은 브라우저에서 파일을 다운로드한 뒤 여세요.</p>
+
+<h2>PC에서 열고 실행하기</h2>
+<p>브라우저에서 실행하려면 Google Colab(코랩)에 ipynb 파일을 업로드하세요. Google 계정이 필요합니다. PC에서 직접 실행하려면 JupyterLab이나 VS Code에서 여세요. VS Code를 쓴다면 먼저 Python을 설치한 다음 Python 확장과 Jupyter 확장을 추가하세요.</p>
+
+<h2>Cellbook에서 CSV 파일을 읽으려면?</h2>
+<p>CSV 파일을 ipynb 파일과 같은 폴더에 넣으면 <code>pd.read_csv("data.csv")</code>처럼 파일 이름으로 읽을 수 있습니다. 파일 앱에서 그 폴더로 CSV를 복사하거나, Cellbook에서 노트북을 연 다음 추가하세요. iPhone에서는 ‘•••’ 메뉴의 ‘노트북 파일’을, iPad에서는 폴더 버튼을 탭한 다음 ‘+’를 탭하면 됩니다.</p>
+<p>노트북이 ‘Cellbook’ 폴더 밖에 있으면 ‘노트북 파일’에서 ‘노트북의 폴더 열기’를 탭하세요. 그러면 Python으로 같은 폴더의 파일을 읽을 수 있습니다.</p>
+
+<h2>실행하지 않고 내용만 볼 수 있나요?</h2>
+<p>네. ipynb 파일에는 마지막으로 실행한 결과도 저장되어 있습니다. 그래서 이 페이지나 Cellbook에서 파일을 열면 그래프와 표가 바로 보입니다. 이 페이지에서는 코드를 실행하지 않고, 웹에 있는 내용도 불러오지 않습니다. 인터랙티브 그래프 자리에는 안내 문구가, 웹 이미지 자리에는 링크가 표시됩니다. Cellbook을 설치하면 파일 앱에서도 노트북을 미리 볼 수 있습니다.</p>
+
+<h2>ipynb는 어떤 파일인가요?</h2>
+<p>JSON 형식의 텍스트 파일입니다. Markdown 텍스트, 코드, 실행 결과가 셀 단위로 들어 있습니다. 반면 .py 파일에는 코드만 들어 있습니다. ipynb는 <a href="https://nbformat.readthedocs.io/">파일 형식</a>이 공개되어 있어 Jupyter, VS Code, Colab, Cellbook에서 같은 파일을 열 수 있습니다. 메모장으로 열면 JSON이 그대로 보입니다.</p>
+
+<h2>PDF로 변환할 수 있나요?</h2>
+<p>네. Cellbook Pro에서 노트북을 PDF나 웹 페이지로 내보낼 수 있습니다. 무료 버전에서는 노트북을 프린트하거나 ipynb 파일을 공유할 수 있습니다.</p>
+</article>
+
+<div class="get">
+<p>Cellbook은 무료이며 iOS 26 또는 iPadOS 26 이상이 필요합니다.</p>
+<a class="store" href="https://apps.apple.com/kr/app/id6845964782"><img src="/media/ko/app-store.svg" width="195" height="60" alt="App Store에서 다운로드"></a>
+</div>
+</main>
+
+<footer>
+<!-- map -->
+<nav class="map" aria-label="사이트맵">
+<div><h2>도구</h2><a href="/ko/open-ipynb/#viewer">ipynb 뷰어</a><a href="/ko/packages/">Python 패키지 목록</a></div>
+<div><h2>블로그</h2><a href="/ko/jupyter-on-ipad/">아이패드 파이썬 앱 비교</a><a href="/ko/open-ipynb/" aria-current="page">ipynb 파일 열기</a></div>
+<div><h2>정보</h2><a href="/ko/support/">문의하기</a><a href="/privacy/" hreflang="en">개인정보 처리방침(영어)</a><a href="/terms/" hreflang="en">이용 약관(영어)</a></div>
+</nav>
+<!-- /map -->
+</footer>
+</body>
+</html>
